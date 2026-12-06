@@ -1,0 +1,570 @@
+{
+  "corpus": {
+    "all_cjk": 60298912,
+    "historical_cjk": 37144775,
+    "modern_cjk": 23154137
+  },
+  "verified_main_text_counts": {
+    "女兄": 31,
+    "女弟": 242,
+    "男兄": 0,
+    "男弟": 5,
+    "女兄弟": 5,
+    "男兄弟": 0,
+    "男姊": 0,
+    "男妹": 0,
+    "男哥": 0,
+    "女哥": 0
+  },
+  "raw_historical_counts": {
+    "女兄": 37,
+    "女弟": 265,
+    "男兄": 1,
+    "男弟": 7,
+    "女兄弟": 6,
+    "男兄弟": 0,
+    "男姊": 0,
+    "男妹": 0,
+    "男哥": 0,
+    "女哥": 0
+  },
+  "cleaned_historical_counts": {
+    "女兄": 37,
+    "女弟": 260,
+    "男兄": 1,
+    "男弟": 6,
+    "女兄弟": 6,
+    "男兄弟": 0,
+    "男姊": 0,
+    "男妹": 0,
+    "男哥": 0,
+    "女哥": 0
+  },
+  "commentary_verified_counts": {
+    "女弟": 5,
+    "男弟": 1
+  },
+  "female_vs_male_main_text": {
+    "successes": 273,
+    "total": 278,
+    "fraction": 0.9820143884892086,
+    "ci_low": 0.9585289985142281,
+    "ci_high": 0.9941349716442807,
+    "interval": "exact Clopper-Pearson 95%",
+    "p_value_two_sided": 5.597510689503788e-74,
+    "rate_ratio_equal_exposures": 54.6,
+    "rate_ratio_upper_unbounded": false,
+    "rate_ratio_ci_low": 23.11323489120672,
+    "rate_ratio_ci_high": 169.50215946950038
+  },
+  "narrative_only_sensitivity": {
+    "excluded_nv_xiong_metalinguistic_mentions": 3,
+    "female_vs_male": {
+      "successes": 270,
+      "total": 275,
+      "fraction": 0.9818181818181818,
+      "ci_low": 0.9580820953572756,
+      "ci_high": 0.9940707100546513,
+      "interval": "exact Clopper-Pearson 95%",
+      "p_value_two_sided": 4.2407317092524605e-73,
+      "rate_ratio_equal_exposures": 54.0,
+      "rate_ratio_upper_unbounded": false,
+      "rate_ratio_ci_low": 22.85615427400826,
+      "rate_ratio_ci_high": 167.65425864094618
+    }
+  },
+  "female_vs_male_including_commentary": {
+    "successes": 278,
+    "total": 284,
+    "fraction": 0.9788732394366197,
+    "ci_low": 0.9545854699155699,
+    "ci_high": 0.9922083200487167,
+    "interval": "exact Clopper-Pearson 95%",
+    "p_value_two_sided": 4.5436765928814595e-74,
+    "rate_ratio_equal_exposures": 46.333333333333336,
+    "rate_ratio_upper_unbounded": false,
+    "rate_ratio_ci_low": 21.019384504054134,
+    "rate_ratio_ci_high": 127.34202716903208
+  },
+  "male_archetype_sensitivity": {
+    "main_text_archetypes": 2,
+    "including_commentary_archetypes": 3,
+    "male_only_deduplicated_main": {
+      "successes": 273,
+      "total": 275,
+      "fraction": 0.9927272727272727,
+      "ci_low": 0.9739767933392889,
+      "ci_high": 0.9991180222757826,
+      "interval": "exact Clopper-Pearson 95%",
+      "p_value_two_sided": 1.2502717316985675e-78,
+      "rate_ratio_equal_exposures": 136.5,
+      "rate_ratio_upper_unbounded": false,
+      "rate_ratio_ci_low": 37.42723969562765,
+      "rate_ratio_ci_high": 1132.8154837043523
+    },
+    "male_only_deduplicated_including_commentary": {
+      "successes": 278,
+      "total": 281,
+      "fraction": 0.9893238434163701,
+      "ci_low": 0.9691184895687628,
+      "ci_high": 0.9977928851243882,
+      "interval": "exact Clopper-Pearson 95%",
+      "p_value_two_sided": 1.9036913674789422e-78,
+      "rate_ratio_equal_exposures": 92.66666666666667,
+      "rate_ratio_upper_unbounded": false,
+      "rate_ratio_ci_low": 31.381835798694667,
+      "rate_ratio_ci_high": 452.08017767893654
+    },
+    "caveat": "Only male archetypes collapsed; female narratives NOT lineage-deduplicated. NOT a fully independent-archetype test."
+  },
+  "seniority_fisher": {
+    "table_rows_female_male_columns_elder_younger": [
+      [
+        31,
+        242
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "odds_ratio": null,
+    "odds_ratio_unbounded": true,
+    "p_value_two_sided": 1.0
+  },
+  "female_seniority": {
+    "successes": 242,
+    "total": 273,
+    "fraction": 0.8864468864468864,
+    "ci_low": 0.8427047320807736,
+    "ci_high": 0.9215290080451416,
+    "interval": "exact Clopper-Pearson 95%",
+    "p_value_two_sided": 1.0372172564649327e-41,
+    "rate_ratio_equal_exposures": 7.806451612903226,
+    "rate_ratio_upper_unbounded": false,
+    "rate_ratio_ci_low": 5.357470337337265,
+    "rate_ratio_ci_high": 11.743562622163164
+  },
+  "male_seniority": {
+    "successes": 5,
+    "total": 5,
+    "fraction": 1.0,
+    "ci_low": 0.4781762498950185,
+    "ci_high": 1.0,
+    "interval": "exact Clopper-Pearson 95%",
+    "p_value_two_sided": 0.0625,
+    "rate_ratio_equal_exposures": null,
+    "rate_ratio_upper_unbounded": true,
+    "rate_ratio_ci_low": 0.9163558573154597,
+    "rate_ratio_ci_high": null
+  },
+  "protected_token_precision": {
+    "男兄": {
+      "successes": 0,
+      "total": 1,
+      "fraction": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.975,
+      "interval": "exact Clopper-Pearson 95%"
+    },
+    "男弟": {
+      "successes": 5,
+      "total": 6,
+      "fraction": 0.8333333333333334,
+      "ci_low": 0.35876542100232517,
+      "ci_high": 0.9957892554855106,
+      "interval": "exact Clopper-Pearson 95%"
+    },
+    "女兄": {
+      "successes": 31,
+      "total": 37,
+      "fraction": 0.8378378378378378,
+      "ci_low": 0.6798629241323288,
+      "ci_high": 0.9380742786666036,
+      "interval": "exact Clopper-Pearson 95%"
+    },
+    "女弟": {
+      "successes": 242,
+      "total": 260,
+      "fraction": 0.9307692307692308,
+      "ci_low": 0.8927906845127667,
+      "ci_high": 0.9584562506191989,
+      "interval": "exact Clopper-Pearson 95%"
+    }
+  },
+  "standalone_nv_xiong_anchors": {
+    "general_lexicographic": 2,
+    "unclear": 1,
+    "male": 23,
+    "female": 5
+  },
+  "anchor_fisher": {
+    "table_rows_male_di_female_elder_columns_female_male_ego": [
+      [
+        6,
+        0
+      ],
+      [
+        5,
+        23
+      ]
+    ],
+    "odds_ratio": null,
+    "odds_ratio_unbounded": true,
+    "p_value_two_sided": 0.00034351894261597856,
+    "excluded_general_or_unclear": 3,
+    "female_share_all_standalone": {
+      "successes": 5,
+      "total": 31,
+      "fraction": 0.16129032258064516,
+      "ci_low": 0.054524326215083525,
+      "ci_high": 0.33727158497317933,
+      "interval": "exact Clopper-Pearson 95%"
+    },
+    "female_share_sexed_egos": {
+      "successes": 5,
+      "total": 28,
+      "fraction": 0.17857142857142858,
+      "ci_low": 0.06064290881920757,
+      "ci_high": 0.3689333494192037,
+      "interval": "exact Clopper-Pearson 95%"
+    }
+  },
+  "female_boundary_categories": {
+    "女兄": {
+      "true_standalone_nv_xiong": 31,
+      "true_nv_xiongdi_plural": 5,
+      "false_positive_boundary": 1
+    },
+    "女弟": {
+      "true_nv_di": 242,
+      "false_positive_cross_boundary": 7,
+      "false_positive_nv_dizi": 11
+    }
+  },
+  "evidence_limits": [
+    "37 女兄/260 女弟 historical cleaned contexts 100% boundary-inspected; five raw 女弟 commentary occurrences separately classified.",
+    "女兄 includes two lexicographic mentions and one editorial textual variant; all three lack sexed narrative ego.",
+    "女弟 anchor_gender deliberately unclear without independent identification; no exhaustive gender claim.",
+    "Garwood intervals condition on exposure and ignore work/lineage dependence.",
+    "P6 is modern translation, NOT independent modern prose; parallel source not added to exposure.",
+    "Literal 邓猛女兄 absent from this raw/cleaned corpus; no invented exclusion.",
+    "Single-token counts use original stored longest-match shards, not new segmentation.",
+    "Dedicated 姊+姐+妹 is a sum of substring counts: compounds can contribute to multiple dedicated terms."
+  ],
+  "parallel": {
+    "pair_count": 809138,
+    "source_sentence_denominators": {
+      "姊": 709,
+      "兄弟": 2387,
+      "妹": 789,
+      "女弟": 126,
+      "男弟": 3,
+      "女兄": 4
+    },
+    "raw_source_sentence_denominators": {
+      "姊": 709,
+      "兄弟": 2387,
+      "妹": 789,
+      "女弟": 133,
+      "男弟": 3,
+      "女兄": 4
+    },
+    "method": "Sentence-level rendering-category cooccurrence, NOT lexical word alignment; categories can sum above 100%. Dedicated terms retain compound occurrences."
+  },
+  "audit_record_counts": {
+    "all_raw_files": 11774,
+    "all_raw_occurrences": 468,
+    "all_cleaned_occurrences": 322
+  },
+  "versions": {
+    "scipy": "1.18.1",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "qhchina": "0.2.7"
+  },
+  "collocations": {
+    "threshold_sensitivity": [
+      {
+        "min_count": 1,
+        "rows": 18,
+        "fdr05_rows": 16
+      },
+      {
+        "min_count": 2,
+        "rows": 3,
+        "fdr05_rows": 3
+      },
+      {
+        "min_count": 3,
+        "rows": 0,
+        "fdr05_rows": 0
+      }
+    ],
+    "female_collocate_rows": 106,
+    "female_fdr05_rows": 66,
+    "top_ten": [
+      {
+        "target": "女兄/女弟",
+        "collocate": "扬古",
+        "exp_local": 0.006691841832182597,
+        "obs_local": 8,
+        "ratio_local": 1195.4855181313717,
+        "obs_global": 123,
+        "p_value": 7.722761831776694e-23,
+        "mi": 10.22338093830293,
+        "log_dice": 9.370643379920391,
+        "log_likelihood": 97.96606225301468,
+        "adjusted_p_value": 4.093063770841648e-21,
+        "qhchina_p_value": 0.0,
+        "qhchina_adjusted_p_value": 0.0,
+        "contingency_a": 8,
+        "contingency_b": 1567,
+        "contingency_c": 115,
+        "contingency_d": 28947739,
+        "context_tokens": 1575,
+        "sample_tokens": 28949429,
+        "p_value_backend": "scipy Fisher exact survival-tail; original qhchina values retained separately",
+        "p_adj": 4.093063770841648e-21,
+        "pmi": 10.22338093830293,
+        "signed_g2": 97.96606225301468,
+        "significant_fdr05": true
+      },
+      {
+        "target": "女兄/女弟",
+        "collocate": "媭",
+        "exp_local": 0.0015233461081391277,
+        "obs_local": 4,
+        "ratio_local": 2625.7985487528344,
+        "obs_global": 28,
+        "p_value": 1.7851636652309982e-13,
+        "mi": 11.358540521584565,
+        "log_dice": 8.766380323240298,
+        "log_likelihood": 55.59866174792528,
+        "adjusted_p_value": 2.6599497498991103e-12,
+        "qhchina_p_value": 0.0,
+        "qhchina_adjusted_p_value": 0.0,
+        "contingency_a": 4,
+        "contingency_b": 1571,
+        "contingency_c": 24,
+        "contingency_d": 28947830,
+        "context_tokens": 1575,
+        "sample_tokens": 28949429,
+        "p_value_backend": "scipy Fisher exact survival-tail; original qhchina values retained separately",
+        "p_adj": 2.6599497498991103e-12,
+        "pmi": 11.358540521584565,
+        "signed_g2": 55.59866174792528,
+        "significant_fdr05": true
+      },
+      {
+        "target": "女兄/女弟",
+        "collocate": "妊",
+        "exp_local": 0.0037539600521999932,
+        "obs_local": 4,
+        "ratio_local": 1065.541440073614,
+        "obs_global": 69,
+        "p_value": 7.523962916817115e-12,
+        "mi": 10.057370986864,
+        "log_dice": 8.582147485114103,
+        "log_likelihood": 48.0236279447692,
+        "adjusted_p_value": 7.975400691826141e-11,
+        "qhchina_p_value": 0.0,
+        "qhchina_adjusted_p_value": 0.0,
+        "contingency_a": 4,
+        "contingency_b": 1571,
+        "contingency_c": 65,
+        "contingency_d": 28947789,
+        "context_tokens": 1575,
+        "sample_tokens": 28949429,
+        "p_value_backend": "scipy Fisher exact survival-tail; original qhchina values retained separately",
+        "p_adj": 7.975400691826141e-11,
+        "pmi": 10.057370986864,
+        "signed_g2": 48.0236279447692,
+        "significant_fdr05": true
+      },
+      {
+        "target": "女兄/女弟",
+        "collocate": "李夫人",
+        "exp_local": 0.003971580924791297,
+        "obs_local": 4,
+        "ratio_local": 1007.1556077408133,
+        "obs_global": 73,
+        "p_value": 9.471226860455627e-12,
+        "mi": 9.976070884762153,
+        "log_dice": 8.565371772363275,
+        "log_likelihood": 47.56003386651464,
+        "adjusted_p_value": 9.126818610984514e-11,
+        "qhchina_p_value": 1.8566670423325604e-09,
+        "qhchina_adjusted_p_value": 1.513897742209626e-08,
+        "contingency_a": 4,
+        "contingency_b": 1571,
+        "contingency_c": 69,
+        "contingency_d": 28947785,
+        "context_tokens": 1575,
+        "sample_tokens": 28949429,
+        "p_value_backend": "scipy Fisher exact survival-tail; original qhchina values retained separately",
+        "p_adj": 9.126818610984514e-11,
+        "pmi": 9.976070884762153,
+        "signed_g2": 47.56003386651464,
+        "significant_fdr05": true
+      },
+      {
+        "target": "女兄/女弟",
+        "collocate": "昂纳",
+        "exp_local": 0.00016321565444347798,
+        "obs_local": 3,
+        "ratio_local": 18380.58984126984,
+        "obs_global": 3,
+        "p_value": 1.607289275661605e-13,
+        "mi": 14.16589544364217,
+        "log_dice": 8.476438043942988,
+        "log_likelihood": 58.9200205228679,
+        "adjusted_p_value": 2.6599497498991103e-12,
+        "qhchina_p_value": 1.6072893334509489e-13,
+        "qhchina_adjusted_p_value": 1.4197722445483381e-12,
+        "contingency_a": 3,
+        "contingency_b": 1572,
+        "contingency_c": 0,
+        "contingency_d": 28947854,
+        "context_tokens": 1575,
+        "sample_tokens": 28949429,
+        "p_value_backend": "scipy Fisher exact survival-tail; original qhchina values retained separately",
+        "p_adj": 2.6599497498991103e-12,
+        "pmi": 14.16589544364217,
+        "signed_g2": 58.9200205228679,
+        "significant_fdr05": true
+      },
+      {
+        "target": "女兄/女弟",
+        "collocate": "同产",
+        "exp_local": 0.006855057486626075,
+        "obs_local": 4,
+        "ratio_local": 583.510788611741,
+        "obs_global": 126,
+        "p_value": 8.689658672066177e-11,
+        "mi": 9.188615520142253,
+        "log_dice": 8.359755063777655,
+        "log_likelihood": 43.104261490132025,
+        "adjusted_p_value": 7.085413994146267e-10,
+        "qhchina_p_value": 0.0,
+        "qhchina_adjusted_p_value": 0.0,
+        "contingency_a": 4,
+        "contingency_b": 1571,
+        "contingency_c": 122,
+        "contingency_d": 28947732,
+        "context_tokens": 1575,
+        "sample_tokens": 28949429,
+        "p_value_backend": "scipy Fisher exact survival-tail; original qhchina values retained separately",
+        "p_adj": 7.085413994146267e-10,
+        "pmi": 9.188615520142253,
+        "signed_g2": 43.104261490132025,
+        "significant_fdr05": true
+      },
+      {
+        "target": "女兄/女弟",
+        "collocate": "园",
+        "exp_local": 0.10244502577235634,
+        "obs_local": 13,
+        "ratio_local": 126.89732763489535,
+        "obs_global": 1883,
+        "p_value": 1.8273654918228144e-23,
+        "mi": 6.987517877169034,
+        "log_dice": 7.626298255388587,
+        "log_likelihood": 100.32719415416449,
+        "adjusted_p_value": 1.9370074213321832e-21,
+        "qhchina_p_value": 0.0,
+        "qhchina_adjusted_p_value": 0.0,
+        "contingency_a": 13,
+        "contingency_b": 1562,
+        "contingency_c": 1870,
+        "contingency_d": 28945984,
+        "context_tokens": 1575,
+        "sample_tokens": 28949429,
+        "p_value_backend": "scipy Fisher exact survival-tail; original qhchina values retained separately",
+        "p_adj": 1.9370074213321832e-21,
+        "pmi": 6.987517877169034,
+        "signed_g2": 100.32719415416449,
+        "significant_fdr05": true
+      },
+      {
+        "target": "女兄/女弟",
+        "collocate": "姨",
+        "exp_local": 0.018606584606556488,
+        "obs_local": 3,
+        "ratio_local": 161.23324422166527,
+        "obs_global": 342,
+        "p_value": 1.0476322418950069e-06,
+        "mi": 7.333005429477428,
+        "log_dice": 7.320519900494554,
+        "log_likelihood": 24.566040611572063,
+        "adjusted_p_value": 4.2711160631104124e-06,
+        "qhchina_p_value": 1.0448683850361462e-06,
+        "qhchina_adjusted_p_value": 4.259848031301211e-06,
+        "contingency_a": 3,
+        "contingency_b": 1572,
+        "contingency_c": 339,
+        "contingency_d": 28947515,
+        "context_tokens": 1575,
+        "sample_tokens": 28949429,
+        "p_value_backend": "scipy Fisher exact survival-tail; original qhchina values retained separately",
+        "p_adj": 4.2711160631104124e-06,
+        "pmi": 7.333005429477428,
+        "signed_g2": 24.566040611572063,
+        "significant_fdr05": true
+      },
+      {
+        "target": "女兄/女弟",
+        "collocate": "嫁",
+        "exp_local": 0.1387877114951041,
+        "obs_local": 11,
+        "ratio_local": 79.2577374574552,
+        "obs_global": 2551,
+        "p_value": 7.682834432930583e-18,
+        "mi": 6.3084798786769944,
+        "log_dice": 6.995907245366117,
+        "log_likelihood": 74.59848011979213,
+        "adjusted_p_value": 2.714601499635473e-16,
+        "qhchina_p_value": 0.0,
+        "qhchina_adjusted_p_value": 0.0,
+        "contingency_a": 11,
+        "contingency_b": 1564,
+        "contingency_c": 2540,
+        "contingency_d": 28945314,
+        "context_tokens": 1575,
+        "sample_tokens": 28949429,
+        "p_value_backend": "scipy Fisher exact survival-tail; original qhchina values retained separately",
+        "p_adj": 2.714601499635473e-16,
+        "pmi": 6.3084798786769944,
+        "signed_g2": 74.59848011979213,
+        "significant_fdr05": true
+      },
+      {
+        "target": "女兄/女弟",
+        "collocate": "娶",
+        "exp_local": 0.11637276161819979,
+        "obs_local": 8,
+        "ratio_local": 68.74460903700735,
+        "obs_global": 2139,
+        "p_value": 7.30067256361416e-13,
+        "mi": 6.103174676477125,
+        "log_dice": 6.763985808099915,
+        "log_likelihood": 51.98774475344435,
+        "adjusted_p_value": 8.598569908256677e-12,
+        "qhchina_p_value": 0.0,
+        "qhchina_adjusted_p_value": 0.0,
+        "contingency_a": 8,
+        "contingency_b": 1567,
+        "contingency_c": 2131,
+        "contingency_d": 28945723,
+        "context_tokens": 1575,
+        "sample_tokens": 28949429,
+        "p_value_backend": "scipy Fisher exact survival-tail; original qhchina values retained separately",
+        "p_adj": 8.598569908256677e-12,
+        "pmi": 6.103174676477125,
+        "signed_g2": 51.98774475344435,
+        "significant_fdr05": true
+      }
+    ]
+  },
+  "script_sha256": "2cb70246cbd33f2645c9c86a8683bd64c26e9dadfecbf9ef27a92f76557c94c2"
+}

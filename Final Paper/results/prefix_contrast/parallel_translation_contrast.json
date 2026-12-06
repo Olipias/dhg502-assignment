@@ -1,0 +1,1236 @@
+{
+  "pair_count": 809138,
+  "source_sentence_denominators": {
+    "姊": 709,
+    "兄弟": 2387,
+    "妹": 789,
+    "女弟": 126,
+    "男弟": 3,
+    "女兄": 4
+  },
+  "raw_source_sentence_denominators": {
+    "姊": 709,
+    "兄弟": 2387,
+    "妹": 789,
+    "女弟": 133,
+    "男弟": 3,
+    "女兄": 4
+  },
+  "cells": [
+    {
+      "classical_term": "男兄",
+      "modern_category": "elder_sister",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 0,
+      "raw_source_term_sentence_count": 0,
+      "fraction_of_source_sentences": 0.0,
+      "denominator_zero": true
+    },
+    {
+      "classical_term": "男兄",
+      "modern_category": "younger_sister",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 0,
+      "raw_source_term_sentence_count": 0,
+      "fraction_of_source_sentences": 0.0,
+      "denominator_zero": true
+    },
+    {
+      "classical_term": "男兄",
+      "modern_category": "sisters",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 0,
+      "raw_source_term_sentence_count": 0,
+      "fraction_of_source_sentences": 0.0,
+      "denominator_zero": true
+    },
+    {
+      "classical_term": "男兄",
+      "modern_category": "brothers",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 0,
+      "raw_source_term_sentence_count": 0,
+      "fraction_of_source_sentences": 0.0,
+      "denominator_zero": true
+    },
+    {
+      "classical_term": "男兄",
+      "modern_category": "retained_prefix",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 0,
+      "raw_source_term_sentence_count": 0,
+      "fraction_of_source_sentences": 0.0,
+      "denominator_zero": true
+    },
+    {
+      "classical_term": "男兄",
+      "modern_category": "no_listed_rendering",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 0,
+      "raw_source_term_sentence_count": 0,
+      "fraction_of_source_sentences": 0.0,
+      "denominator_zero": true
+    },
+    {
+      "classical_term": "男弟",
+      "modern_category": "elder_sister",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 3,
+      "raw_source_term_sentence_count": 3,
+      "fraction_of_source_sentences": 0.0,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "男弟",
+      "modern_category": "younger_sister",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 3,
+      "raw_source_term_sentence_count": 3,
+      "fraction_of_source_sentences": 0.0,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "男弟",
+      "modern_category": "sisters",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 3,
+      "raw_source_term_sentence_count": 3,
+      "fraction_of_source_sentences": 0.0,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "男弟",
+      "modern_category": "brothers",
+      "aligned_sentence_count": 3,
+      "source_term_sentence_count": 3,
+      "raw_source_term_sentence_count": 3,
+      "fraction_of_source_sentences": 1.0,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "男弟",
+      "modern_category": "retained_prefix",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 3,
+      "raw_source_term_sentence_count": 3,
+      "fraction_of_source_sentences": 0.0,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "男弟",
+      "modern_category": "no_listed_rendering",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 3,
+      "raw_source_term_sentence_count": 3,
+      "fraction_of_source_sentences": 0.0,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "男兄弟",
+      "modern_category": "elder_sister",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 0,
+      "raw_source_term_sentence_count": 0,
+      "fraction_of_source_sentences": 0.0,
+      "denominator_zero": true
+    },
+    {
+      "classical_term": "男兄弟",
+      "modern_category": "younger_sister",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 0,
+      "raw_source_term_sentence_count": 0,
+      "fraction_of_source_sentences": 0.0,
+      "denominator_zero": true
+    },
+    {
+      "classical_term": "男兄弟",
+      "modern_category": "sisters",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 0,
+      "raw_source_term_sentence_count": 0,
+      "fraction_of_source_sentences": 0.0,
+      "denominator_zero": true
+    },
+    {
+      "classical_term": "男兄弟",
+      "modern_category": "brothers",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 0,
+      "raw_source_term_sentence_count": 0,
+      "fraction_of_source_sentences": 0.0,
+      "denominator_zero": true
+    },
+    {
+      "classical_term": "男兄弟",
+      "modern_category": "retained_prefix",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 0,
+      "raw_source_term_sentence_count": 0,
+      "fraction_of_source_sentences": 0.0,
+      "denominator_zero": true
+    },
+    {
+      "classical_term": "男兄弟",
+      "modern_category": "no_listed_rendering",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 0,
+      "raw_source_term_sentence_count": 0,
+      "fraction_of_source_sentences": 0.0,
+      "denominator_zero": true
+    },
+    {
+      "classical_term": "女兄弟",
+      "modern_category": "elder_sister",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 0,
+      "raw_source_term_sentence_count": 0,
+      "fraction_of_source_sentences": 0.0,
+      "denominator_zero": true
+    },
+    {
+      "classical_term": "女兄弟",
+      "modern_category": "younger_sister",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 0,
+      "raw_source_term_sentence_count": 0,
+      "fraction_of_source_sentences": 0.0,
+      "denominator_zero": true
+    },
+    {
+      "classical_term": "女兄弟",
+      "modern_category": "sisters",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 0,
+      "raw_source_term_sentence_count": 0,
+      "fraction_of_source_sentences": 0.0,
+      "denominator_zero": true
+    },
+    {
+      "classical_term": "女兄弟",
+      "modern_category": "brothers",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 0,
+      "raw_source_term_sentence_count": 0,
+      "fraction_of_source_sentences": 0.0,
+      "denominator_zero": true
+    },
+    {
+      "classical_term": "女兄弟",
+      "modern_category": "retained_prefix",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 0,
+      "raw_source_term_sentence_count": 0,
+      "fraction_of_source_sentences": 0.0,
+      "denominator_zero": true
+    },
+    {
+      "classical_term": "女兄弟",
+      "modern_category": "no_listed_rendering",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 0,
+      "raw_source_term_sentence_count": 0,
+      "fraction_of_source_sentences": 0.0,
+      "denominator_zero": true
+    },
+    {
+      "classical_term": "女兄",
+      "modern_category": "elder_sister",
+      "aligned_sentence_count": 3,
+      "source_term_sentence_count": 4,
+      "raw_source_term_sentence_count": 4,
+      "fraction_of_source_sentences": 0.75,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "女兄",
+      "modern_category": "younger_sister",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 4,
+      "raw_source_term_sentence_count": 4,
+      "fraction_of_source_sentences": 0.0,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "女兄",
+      "modern_category": "sisters",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 4,
+      "raw_source_term_sentence_count": 4,
+      "fraction_of_source_sentences": 0.0,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "女兄",
+      "modern_category": "brothers",
+      "aligned_sentence_count": 1,
+      "source_term_sentence_count": 4,
+      "raw_source_term_sentence_count": 4,
+      "fraction_of_source_sentences": 0.25,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "女兄",
+      "modern_category": "retained_prefix",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 4,
+      "raw_source_term_sentence_count": 4,
+      "fraction_of_source_sentences": 0.0,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "女兄",
+      "modern_category": "no_listed_rendering",
+      "aligned_sentence_count": 1,
+      "source_term_sentence_count": 4,
+      "raw_source_term_sentence_count": 4,
+      "fraction_of_source_sentences": 0.25,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "女弟",
+      "modern_category": "elder_sister",
+      "aligned_sentence_count": 3,
+      "source_term_sentence_count": 126,
+      "raw_source_term_sentence_count": 133,
+      "fraction_of_source_sentences": 0.023809523809523808,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "女弟",
+      "modern_category": "younger_sister",
+      "aligned_sentence_count": 117,
+      "source_term_sentence_count": 126,
+      "raw_source_term_sentence_count": 133,
+      "fraction_of_source_sentences": 0.9285714285714286,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "女弟",
+      "modern_category": "sisters",
+      "aligned_sentence_count": 2,
+      "source_term_sentence_count": 126,
+      "raw_source_term_sentence_count": 133,
+      "fraction_of_source_sentences": 0.015873015873015872,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "女弟",
+      "modern_category": "brothers",
+      "aligned_sentence_count": 6,
+      "source_term_sentence_count": 126,
+      "raw_source_term_sentence_count": 133,
+      "fraction_of_source_sentences": 0.047619047619047616,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "女弟",
+      "modern_category": "retained_prefix",
+      "aligned_sentence_count": 4,
+      "source_term_sentence_count": 126,
+      "raw_source_term_sentence_count": 133,
+      "fraction_of_source_sentences": 0.031746031746031744,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "女弟",
+      "modern_category": "no_listed_rendering",
+      "aligned_sentence_count": 5,
+      "source_term_sentence_count": 126,
+      "raw_source_term_sentence_count": 133,
+      "fraction_of_source_sentences": 0.03968253968253968,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "姊",
+      "modern_category": "elder_sister",
+      "aligned_sentence_count": 481,
+      "source_term_sentence_count": 709,
+      "raw_source_term_sentence_count": 709,
+      "fraction_of_source_sentences": 0.6784203102961918,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "姊",
+      "modern_category": "younger_sister",
+      "aligned_sentence_count": 153,
+      "source_term_sentence_count": 709,
+      "raw_source_term_sentence_count": 709,
+      "fraction_of_source_sentences": 0.2157968970380818,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "姊",
+      "modern_category": "sisters",
+      "aligned_sentence_count": 127,
+      "source_term_sentence_count": 709,
+      "raw_source_term_sentence_count": 709,
+      "fraction_of_source_sentences": 0.17912552891396333,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "姊",
+      "modern_category": "brothers",
+      "aligned_sentence_count": 80,
+      "source_term_sentence_count": 709,
+      "raw_source_term_sentence_count": 709,
+      "fraction_of_source_sentences": 0.11283497884344147,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "姊",
+      "modern_category": "retained_prefix",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 709,
+      "raw_source_term_sentence_count": 709,
+      "fraction_of_source_sentences": 0.0,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "姊",
+      "modern_category": "no_listed_rendering",
+      "aligned_sentence_count": 85,
+      "source_term_sentence_count": 709,
+      "raw_source_term_sentence_count": 709,
+      "fraction_of_source_sentences": 0.11988716502115655,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "妹",
+      "modern_category": "elder_sister",
+      "aligned_sentence_count": 19,
+      "source_term_sentence_count": 789,
+      "raw_source_term_sentence_count": 789,
+      "fraction_of_source_sentences": 0.024081115335868188,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "妹",
+      "modern_category": "younger_sister",
+      "aligned_sentence_count": 738,
+      "source_term_sentence_count": 789,
+      "raw_source_term_sentence_count": 789,
+      "fraction_of_source_sentences": 0.935361216730038,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "妹",
+      "modern_category": "sisters",
+      "aligned_sentence_count": 120,
+      "source_term_sentence_count": 789,
+      "raw_source_term_sentence_count": 789,
+      "fraction_of_source_sentences": 0.1520912547528517,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "妹",
+      "modern_category": "brothers",
+      "aligned_sentence_count": 75,
+      "source_term_sentence_count": 789,
+      "raw_source_term_sentence_count": 789,
+      "fraction_of_source_sentences": 0.09505703422053231,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "妹",
+      "modern_category": "retained_prefix",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 789,
+      "raw_source_term_sentence_count": 789,
+      "fraction_of_source_sentences": 0.0,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "妹",
+      "modern_category": "no_listed_rendering",
+      "aligned_sentence_count": 48,
+      "source_term_sentence_count": 789,
+      "raw_source_term_sentence_count": 789,
+      "fraction_of_source_sentences": 0.060836501901140684,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "兄弟",
+      "modern_category": "elder_sister",
+      "aligned_sentence_count": 12,
+      "source_term_sentence_count": 2387,
+      "raw_source_term_sentence_count": 2387,
+      "fraction_of_source_sentences": 0.005027230833682447,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "兄弟",
+      "modern_category": "younger_sister",
+      "aligned_sentence_count": 53,
+      "source_term_sentence_count": 2387,
+      "raw_source_term_sentence_count": 2387,
+      "fraction_of_source_sentences": 0.022203602848764138,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "兄弟",
+      "modern_category": "sisters",
+      "aligned_sentence_count": 40,
+      "source_term_sentence_count": 2387,
+      "raw_source_term_sentence_count": 2387,
+      "fraction_of_source_sentences": 0.016757436112274822,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "兄弟",
+      "modern_category": "brothers",
+      "aligned_sentence_count": 2241,
+      "source_term_sentence_count": 2387,
+      "raw_source_term_sentence_count": 2387,
+      "fraction_of_source_sentences": 0.9388353581901969,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "兄弟",
+      "modern_category": "retained_prefix",
+      "aligned_sentence_count": 1,
+      "source_term_sentence_count": 2387,
+      "raw_source_term_sentence_count": 2387,
+      "fraction_of_source_sentences": 0.00041893590280687055,
+      "denominator_zero": false
+    },
+    {
+      "classical_term": "兄弟",
+      "modern_category": "no_listed_rendering",
+      "aligned_sentence_count": 139,
+      "source_term_sentence_count": 2387,
+      "raw_source_term_sentence_count": 2387,
+      "fraction_of_source_sentences": 0.05823209049015501,
+      "denominator_zero": false
+    }
+  ],
+  "verbatim_rare_pairs": [
+    {
+      "pair_id": "M0520_00006",
+      "doc_id": "M0520",
+      "work_title": "史记",
+      "chapter_title": "七十列传/卫将军骠骑列传",
+      "line_number": 6,
+      "source_verbatim": "後子夫男弟步、广皆冒卫氏。",
+      "target_verbatim": "后来卫子夫的弟弟步和广都冒充姓卫。",
+      "source": "后子夫男弟步、广皆冒卫氏。",
+      "target": "后来卫子夫的弟弟步和广都冒充姓卫。",
+      "source_raw_path": "data/raw/P6_Modern_Comparison/parallel/史记/七十列传/卫将军骠骑列传/source.txt",
+      "target_raw_path": "data/raw/P6_Modern_Comparison/parallel/史记/七十列传/卫将军骠骑列传/target.txt",
+      "source_raw_character_start": 109,
+      "source_raw_character_end": 122,
+      "target_raw_character_start": 158,
+      "target_raw_character_end": 175,
+      "source_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E5%8F%B2%E8%AE%B0/%E4%B8%83%E5%8D%81%E5%88%97%E4%BC%A0/%E5%8D%AB%E5%B0%86%E5%86%9B%E9%AA%A0%E9%AA%91%E5%88%97%E4%BC%A0/source.txt",
+      "target_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E5%8F%B2%E8%AE%B0/%E4%B8%83%E5%8D%81%E5%88%97%E4%BC%A0/%E5%8D%AB%E5%B0%86%E5%86%9B%E9%AA%A0%E9%AA%91%E5%88%97%E4%BC%A0/target.txt",
+      "classical_term": "男弟",
+      "source_verdicts": [
+        {
+          "is_true_kinship": true,
+          "classification": "true_kinship_female_anchor",
+          "anchor_gender": "female",
+          "anchor_evidence": "卫子夫",
+          "intertextual_lineage": "Wei_Zifu_Shiji_to_Qian_Hanshu",
+          "verification_basis": "local-clause rule; anchor not inferred"
+        }
+      ],
+      "source_verified": true,
+      "matched_modern_categories": [
+        "brothers"
+      ],
+      "analysis_unit": "aligned sentence; categories nonexclusive"
+    },
+    {
+      "pair_id": "M0780_00108",
+      "doc_id": "M0780",
+      "work_title": "太平广记",
+      "chapter_title": "卷一百一十三·报应十",
+      "line_number": 108,
+      "source_verbatim": "其第一措行，昔者娶妻之始，夫妇为誓，有子无子，终不相弃。而其人本是祭酒，尝亦奉道供化，徒众中得一女弟子，因而奸之，遂弃本妻，妻尝诉冤。",
+      "target_verbatim": "第一个人的罪错，过去刚娶妻的时候，夫妇发誓，有子无子，始终不相背弃，而他本是祭酒，也曾奉道供化，在众徒中得到了一个女弟子，因而强奸了她，就抛弃了原妻，他的妻子曾经诉冤。",
+      "source": "其第一措行，昔者娶妻之始，夫妇为誓，有子无子，终不相弃。而其人本是祭酒，尝亦奉道供化，徒众中得一女弟子，因而奸之，遂弃本妻，妻尝诉冤。",
+      "target": "第一个人的罪错，过去刚娶妻的时候，夫妇发誓，有子无子，始终不相背弃，而他本是祭酒，也曾奉道供化，在众徒中得到了一个女弟子，因而强奸了她，就抛弃了原妻，他的妻子曾经诉冤。",
+      "source_raw_path": "data/raw/P6_Modern_Comparison/parallel/太平广记/卷一百一十三·报应十/source.txt",
+      "target_raw_path": "data/raw/P6_Modern_Comparison/parallel/太平广记/卷一百一十三·报应十/target.txt",
+      "source_raw_character_start": 2656,
+      "source_raw_character_end": 2723,
+      "target_raw_character_start": 3552,
+      "target_raw_character_end": 3636,
+      "source_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E5%A4%AA%E5%B9%B3%E5%B9%BF%E8%AE%B0/%E5%8D%B7%E4%B8%80%E7%99%BE%E4%B8%80%E5%8D%81%E4%B8%89%C2%B7%E6%8A%A5%E5%BA%94%E5%8D%81/source.txt",
+      "target_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E5%A4%AA%E5%B9%B3%E5%B9%BF%E8%AE%B0/%E5%8D%B7%E4%B8%80%E7%99%BE%E4%B8%80%E5%8D%81%E4%B8%89%C2%B7%E6%8A%A5%E5%BA%94%E5%8D%81/target.txt",
+      "classical_term": "女弟",
+      "source_verdicts": [
+        {
+          "is_true_kinship": false,
+          "classification": "false_positive_nv_dizi",
+          "anchor_gender": "unclear",
+          "anchor_evidence": "女弟子 = female disciple/performer",
+          "intertextual_lineage": "",
+          "verification_basis": "local-clause rule; anchor not inferred"
+        }
+      ],
+      "source_verified": false,
+      "matched_modern_categories": [
+        "retained_prefix"
+      ],
+      "analysis_unit": "aligned sentence; categories nonexclusive"
+    },
+    {
+      "pair_id": "M0804_00135",
+      "doc_id": "M0804",
+      "work_title": "太平广记",
+      "chapter_title": "卷一百三十八·征应四",
+      "line_number": 135,
+      "source_verbatim": "后数月，忽有蜀僧诣门求食。临去，谓侯母曰： 女弟子当有后福，合得儿子力。 ",
+      "target_verbatim": "几个月后，忽然有个四川的和尚到弘实家门前要吃的，临走时对侯母说： 你应当有后福，全靠儿子的力量。 ",
+      "source": "后数月，忽有蜀僧诣门求食。临去，谓侯母曰： 女弟子当有后福，合得儿子力。",
+      "target": "几个月后，忽然有个四川的和尚到弘实家门前要吃的，临走时对侯母说： 你应当有后福，全靠儿子的力量。",
+      "source_raw_path": "data/raw/P6_Modern_Comparison/parallel/太平广记/卷一百三十八·征应四/source.txt",
+      "target_raw_path": "data/raw/P6_Modern_Comparison/parallel/太平广记/卷一百三十八·征应四/target.txt",
+      "source_raw_character_start": 2809,
+      "source_raw_character_end": 2846,
+      "target_raw_character_start": 4331,
+      "target_raw_character_end": 4380,
+      "source_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E5%A4%AA%E5%B9%B3%E5%B9%BF%E8%AE%B0/%E5%8D%B7%E4%B8%80%E7%99%BE%E4%B8%89%E5%8D%81%E5%85%AB%C2%B7%E5%BE%81%E5%BA%94%E5%9B%9B/source.txt",
+      "target_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E5%A4%AA%E5%B9%B3%E5%B9%BF%E8%AE%B0/%E5%8D%B7%E4%B8%80%E7%99%BE%E4%B8%89%E5%8D%81%E5%85%AB%C2%B7%E5%BE%81%E5%BA%94%E5%9B%9B/target.txt",
+      "classical_term": "女弟",
+      "source_verdicts": [
+        {
+          "is_true_kinship": false,
+          "classification": "false_positive_nv_dizi",
+          "anchor_gender": "unclear",
+          "anchor_evidence": "女弟子 = female disciple/performer",
+          "intertextual_lineage": "",
+          "verification_basis": "local-clause rule; anchor not inferred"
+        }
+      ],
+      "source_verified": false,
+      "matched_modern_categories": [],
+      "analysis_unit": "aligned sentence; categories nonexclusive"
+    },
+    {
+      "pair_id": "M0976_00057",
+      "doc_id": "M0976",
+      "work_title": "太平广记",
+      "chapter_title": "卷三百六十八·精怪一",
+      "line_number": 57,
+      "source_verbatim": "于是持骨低儿女弟妹甥侄妻妾等，吞之于腹中。",
+      "target_verbatim": "于是把勃都骨低的儿女、弟妹、甥侄、妻妾等，吞到肚子里去。",
+      "source": "于是持骨低儿女弟妹甥侄妻妾等，吞之于腹中。",
+      "target": "于是把勃都骨低的儿女、弟妹、甥侄、妻妾等，吞到肚子里去。",
+      "source_raw_path": "data/raw/P6_Modern_Comparison/parallel/太平广记/卷三百六十八·精怪一/source.txt",
+      "target_raw_path": "data/raw/P6_Modern_Comparison/parallel/太平广记/卷三百六十八·精怪一/target.txt",
+      "source_raw_character_start": 990,
+      "source_raw_character_end": 1011,
+      "target_raw_character_start": 1492,
+      "target_raw_character_end": 1520,
+      "source_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E5%A4%AA%E5%B9%B3%E5%B9%BF%E8%AE%B0/%E5%8D%B7%E4%B8%89%E7%99%BE%E5%85%AD%E5%8D%81%E5%85%AB%C2%B7%E7%B2%BE%E6%80%AA%E4%B8%80/source.txt",
+      "target_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E5%A4%AA%E5%B9%B3%E5%B9%BF%E8%AE%B0/%E5%8D%B7%E4%B8%89%E7%99%BE%E5%85%AD%E5%8D%81%E5%85%AB%C2%B7%E7%B2%BE%E6%80%AA%E4%B8%80/target.txt",
+      "classical_term": "女弟",
+      "source_verdicts": [
+        {
+          "is_true_kinship": false,
+          "classification": "false_positive_cross_boundary",
+          "anchor_gender": "unclear",
+          "anchor_evidence": "女 belongs to preceding constituent",
+          "intertextual_lineage": "",
+          "verification_basis": "local-clause rule; anchor not inferred"
+        }
+      ],
+      "source_verified": false,
+      "matched_modern_categories": [
+        "younger_sister"
+      ],
+      "analysis_unit": "aligned sentence; categories nonexclusive"
+    },
+    {
+      "pair_id": "M0983_00162",
+      "doc_id": "M0983",
+      "work_title": "太平广记",
+      "chapter_title": "卷三百四十九·鬼三十",
+      "line_number": 162,
+      "source_verbatim": "鬼曰：我女子也，女弟兄三人，俱未笄而殁，父母葬我于郡城之北久矣。",
+      "target_verbatim": "鬼说：我是女子，我有姊妹三人。都未成年就死了，父母把我们埋在县城北已经很久了。",
+      "source": "鬼曰：我女子也，女弟兄三人，俱未笄而殁，父母葬我于郡城之北久矣。",
+      "target": "鬼说：我是女子，我有姊妹三人。都未成年就死了，父母把我们埋在县城北已经很久了。",
+      "source_raw_path": "data/raw/P6_Modern_Comparison/parallel/太平广记/卷三百四十九·鬼三十/source.txt",
+      "target_raw_path": "data/raw/P6_Modern_Comparison/parallel/太平广记/卷三百四十九·鬼三十/target.txt",
+      "source_raw_character_start": 3554,
+      "source_raw_character_end": 3586,
+      "target_raw_character_start": 5456,
+      "target_raw_character_end": 5495,
+      "source_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E5%A4%AA%E5%B9%B3%E5%B9%BF%E8%AE%B0/%E5%8D%B7%E4%B8%89%E7%99%BE%E5%9B%9B%E5%8D%81%E4%B9%9D%C2%B7%E9%AC%BC%E4%B8%89%E5%8D%81/source.txt",
+      "target_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E5%A4%AA%E5%B9%B3%E5%B9%BF%E8%AE%B0/%E5%8D%B7%E4%B8%89%E7%99%BE%E5%9B%9B%E5%8D%81%E4%B9%9D%C2%B7%E9%AC%BC%E4%B8%89%E5%8D%81/target.txt",
+      "classical_term": "女弟",
+      "source_verdicts": [
+        {
+          "is_true_kinship": false,
+          "classification": "false_positive_cross_boundary",
+          "anchor_gender": "unclear",
+          "anchor_evidence": "女 + 弟兄三人",
+          "intertextual_lineage": "",
+          "verification_basis": "local-clause rule; anchor not inferred"
+        }
+      ],
+      "source_verified": false,
+      "matched_modern_categories": [
+        "younger_sister",
+        "sisters"
+      ],
+      "analysis_unit": "aligned sentence; categories nonexclusive"
+    },
+    {
+      "pair_id": "M0987_00197",
+      "doc_id": "M0987",
+      "work_title": "太平广记",
+      "chapter_title": "卷三百四十六·鬼三十",
+      "line_number": 197,
+      "source_verbatim": "方义家居华州，女兄衣佛者亦在此。一旦溘死君手，命不敢惜，顾人弟之情不足。能相容面辞乎？",
+      "target_verbatim": "我家住华州，姐姐出家在这里，一旦突然死在你的手里，命不可惜，想到做弟弟的情谊还不完备，可以容许我当面告辞吗？",
+      "source": "方义家居华州，女兄衣佛者亦在此。一旦溘死君手，命不敢惜，顾人弟之情不足。能相容面辞乎？",
+      "target": "我家住华州，姐姐出家在这里，一旦突然死在你的手里，命不可惜，想到做弟弟的情谊还不完备，可以容许我当面告辞吗？",
+      "source_raw_path": "data/raw/P6_Modern_Comparison/parallel/太平广记/卷三百四十六·鬼三十/source.txt",
+      "target_raw_path": "data/raw/P6_Modern_Comparison/parallel/太平广记/卷三百四十六·鬼三十/target.txt",
+      "source_raw_character_start": 3989,
+      "source_raw_character_end": 4032,
+      "target_raw_character_start": 5190,
+      "target_raw_character_end": 5244,
+      "source_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E5%A4%AA%E5%B9%B3%E5%B9%BF%E8%AE%B0/%E5%8D%B7%E4%B8%89%E7%99%BE%E5%9B%9B%E5%8D%81%E5%85%AD%C2%B7%E9%AC%BC%E4%B8%89%E5%8D%81/source.txt",
+      "target_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E5%A4%AA%E5%B9%B3%E5%B9%BF%E8%AE%B0/%E5%8D%B7%E4%B8%89%E7%99%BE%E5%9B%9B%E5%8D%81%E5%85%AD%C2%B7%E9%AC%BC%E4%B8%89%E5%8D%81/target.txt",
+      "classical_term": "女兄",
+      "source_verdicts": [
+        {
+          "is_true_kinship": true,
+          "classification": "true_standalone_nv_xiong",
+          "anchor_gender": "unclear",
+          "anchor_evidence": "",
+          "intertextual_lineage": "",
+          "verification_basis": "local-clause rule; anchor not inferred"
+        }
+      ],
+      "source_verified": true,
+      "matched_modern_categories": [
+        "elder_sister",
+        "brothers"
+      ],
+      "analysis_unit": "aligned sentence; categories nonexclusive"
+    },
+    {
+      "pair_id": "M1018_00026",
+      "doc_id": "M1018",
+      "work_title": "太平广记",
+      "chapter_title": "卷二十六·神仙二十六",
+      "line_number": 26,
+      "source_verbatim": "二京受道箓者，文武中外男女弟子千余人。",
+      "target_verbatim": "二京之中接受道家符箓图诀的，文的武的，宫内的宫外的，男的女的，共有弟子一千多人。",
+      "source": "二京受道箓者，文武中外男女弟子千余人。",
+      "target": "二京之中接受道家符箓图诀的，文的武的，宫内的宫外的，男的女的，共有弟子一千多人。",
+      "source_raw_path": "data/raw/P6_Modern_Comparison/parallel/太平广记/卷二十六·神仙二十六/source.txt",
+      "target_raw_path": "data/raw/P6_Modern_Comparison/parallel/太平广记/卷二十六·神仙二十六/target.txt",
+      "source_raw_character_start": 468,
+      "source_raw_character_end": 487,
+      "target_raw_character_start": 733,
+      "target_raw_character_end": 773,
+      "source_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E5%A4%AA%E5%B9%B3%E5%B9%BF%E8%AE%B0/%E5%8D%B7%E4%BA%8C%E5%8D%81%E5%85%AD%C2%B7%E7%A5%9E%E4%BB%99%E4%BA%8C%E5%8D%81%E5%85%AD/source.txt",
+      "target_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E5%A4%AA%E5%B9%B3%E5%B9%BF%E8%AE%B0/%E5%8D%B7%E4%BA%8C%E5%8D%81%E5%85%AD%C2%B7%E7%A5%9E%E4%BB%99%E4%BA%8C%E5%8D%81%E5%85%AD/target.txt",
+      "classical_term": "女弟",
+      "source_verdicts": [
+        {
+          "is_true_kinship": false,
+          "classification": "false_positive_nv_dizi",
+          "anchor_gender": "unclear",
+          "anchor_evidence": "女弟子 = female disciple/performer",
+          "intertextual_lineage": "",
+          "verification_basis": "local-clause rule; anchor not inferred"
+        }
+      ],
+      "source_verified": false,
+      "matched_modern_categories": [],
+      "analysis_unit": "aligned sentence; categories nonexclusive"
+    },
+    {
+      "pair_id": "M1076_00122",
+      "doc_id": "M1076",
+      "work_title": "太平广记",
+      "chapter_title": "卷二百五十二·诙谐八",
+      "line_number": 122,
+      "source_verbatim": "妇女列次礼拜，俳优王舍城飘言曰：女弟子勤苦礼拜，愿后身面孔，一切似和尚。",
+      "target_verbatim": "妇女们排着队依次向他行礼。艺人王舍城道：女弟子们勤苦礼拜，希望他们下跪时的后身，完全像个和尚。",
+      "source": "妇女列次礼拜，俳优王舍城飘言曰：女弟子勤苦礼拜，愿后身面孔，一切似和尚。",
+      "target": "妇女们排着队依次向他行礼。艺人王舍城道：女弟子们勤苦礼拜，希望他们下跪时的后身，完全像个和尚。",
+      "source_raw_path": "data/raw/P6_Modern_Comparison/parallel/太平广记/卷二百五十二·诙谐八/source.txt",
+      "target_raw_path": "data/raw/P6_Modern_Comparison/parallel/太平广记/卷二百五十二·诙谐八/target.txt",
+      "source_raw_character_start": 2492,
+      "source_raw_character_end": 2528,
+      "target_raw_character_start": 3342,
+      "target_raw_character_end": 3389,
+      "source_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E5%A4%AA%E5%B9%B3%E5%B9%BF%E8%AE%B0/%E5%8D%B7%E4%BA%8C%E7%99%BE%E4%BA%94%E5%8D%81%E4%BA%8C%C2%B7%E8%AF%99%E8%B0%90%E5%85%AB/source.txt",
+      "target_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E5%A4%AA%E5%B9%B3%E5%B9%BF%E8%AE%B0/%E5%8D%B7%E4%BA%8C%E7%99%BE%E4%BA%94%E5%8D%81%E4%BA%8C%C2%B7%E8%AF%99%E8%B0%90%E5%85%AB/target.txt",
+      "classical_term": "女弟",
+      "source_verdicts": [
+        {
+          "is_true_kinship": false,
+          "classification": "false_positive_nv_dizi",
+          "anchor_gender": "unclear",
+          "anchor_evidence": "女弟子 = female disciple/performer",
+          "intertextual_lineage": "",
+          "verification_basis": "local-clause rule; anchor not inferred"
+        }
+      ],
+      "source_verified": false,
+      "matched_modern_categories": [
+        "retained_prefix"
+      ],
+      "analysis_unit": "aligned sentence; categories nonexclusive"
+    },
+    {
+      "pair_id": "M1672_00061",
+      "doc_id": "M1672",
+      "work_title": "宋史",
+      "chapter_title": "列传/卷一百八十六",
+      "line_number": 61,
+      "source_verbatim": "从女兄既适人而丧其夫，珦迎以归，教养其子，均于子侄。",
+      "target_verbatim": "侄女嫁人后死了丈夫，程王向把她接回来，教育抚养她们母子，像对待儿子、侄儿一样。",
+      "source": "从女兄既适人而丧其夫，珦迎以归，教养其子，均于子侄。",
+      "target": "侄女嫁人后死了丈夫，程王向把她接回来，教育抚养她们母子，像对待儿子、侄儿一样。",
+      "source_raw_path": "data/raw/P6_Modern_Comparison/parallel/宋史/列传/卷一百八十六/source.txt",
+      "target_raw_path": "data/raw/P6_Modern_Comparison/parallel/宋史/列传/卷一百八十六/target.txt",
+      "source_raw_character_start": 1573,
+      "source_raw_character_end": 1599,
+      "target_raw_character_start": 2356,
+      "target_raw_character_end": 2395,
+      "source_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E5%AE%8B%E5%8F%B2/%E5%88%97%E4%BC%A0/%E5%8D%B7%E4%B8%80%E7%99%BE%E5%85%AB%E5%8D%81%E5%85%AD/source.txt",
+      "target_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E5%AE%8B%E5%8F%B2/%E5%88%97%E4%BC%A0/%E5%8D%B7%E4%B8%80%E7%99%BE%E5%85%AB%E5%8D%81%E5%85%AD/target.txt",
+      "classical_term": "女兄",
+      "source_verdicts": [
+        {
+          "is_true_kinship": true,
+          "classification": "true_standalone_nv_xiong",
+          "anchor_gender": "unclear",
+          "anchor_evidence": "",
+          "intertextual_lineage": "",
+          "verification_basis": "local-clause rule; anchor not inferred"
+        }
+      ],
+      "source_verified": true,
+      "matched_modern_categories": [],
+      "analysis_unit": "aligned sentence; categories nonexclusive"
+    },
+    {
+      "pair_id": "M2600_00003",
+      "doc_id": "M2600",
+      "work_title": "新唐书",
+      "chapter_title": "列传/卷二十六",
+      "line_number": 3,
+      "source_verbatim": "国除，以女兄为隋晋王妃，故入长安。",
+      "target_verbatim": "后梁灭亡，因姐姐是隋朝晋王杨广的妃，所以一同进了长安。",
+      "source": "国除，以女兄为隋晋王妃，故入长安。",
+      "target": "后梁灭亡，因姐姐是隋朝晋王杨广的妃，所以一同进了长安。",
+      "source_raw_path": "data/raw/P6_Modern_Comparison/parallel/新唐书/列传/卷二十六/source.txt",
+      "target_raw_path": "data/raw/P6_Modern_Comparison/parallel/新唐书/列传/卷二十六/target.txt",
+      "source_raw_character_start": 26,
+      "source_raw_character_end": 43,
+      "target_raw_character_start": 34,
+      "target_raw_character_end": 61,
+      "source_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E6%96%B0%E5%94%90%E4%B9%A6/%E5%88%97%E4%BC%A0/%E5%8D%B7%E4%BA%8C%E5%8D%81%E5%85%AD/source.txt",
+      "target_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E6%96%B0%E5%94%90%E4%B9%A6/%E5%88%97%E4%BC%A0/%E5%8D%B7%E4%BA%8C%E5%8D%81%E5%85%AD/target.txt",
+      "classical_term": "女兄",
+      "source_verdicts": [
+        {
+          "is_true_kinship": true,
+          "classification": "true_standalone_nv_xiong",
+          "anchor_gender": "unclear",
+          "anchor_evidence": "",
+          "intertextual_lineage": "",
+          "verification_basis": "local-clause rule; anchor not inferred"
+        }
+      ],
+      "source_verified": true,
+      "matched_modern_categories": [
+        "elder_sister"
+      ],
+      "analysis_unit": "aligned sentence; categories nonexclusive"
+    },
+    {
+      "pair_id": "M2776_00242",
+      "doc_id": "M2776",
+      "work_title": "明史",
+      "chapter_title": "列传/卷一",
+      "line_number": 242,
+      "source_verbatim": "恺女兄夫韦父成者出冒之，有司待以戚畹，名所居里曰迎恩里。",
+      "target_verbatim": "陆恺的姐夫韦父成出来冒称，有关官员便以外戚之礼待他，划给他三十亩地，将其所住地方称作迎恩里。",
+      "source": "恺女兄夫韦父成者出冒之，有司待以戚畹，名所居里曰迎恩里。",
+      "target": "陆恺的姐夫韦父成出来冒称，有关官员便以外戚之礼待他，划给他三十亩地，将其所住地方称作迎恩里。",
+      "source_raw_path": "data/raw/P6_Modern_Comparison/parallel/明史/列传/卷一/source.txt",
+      "target_raw_path": "data/raw/P6_Modern_Comparison/parallel/明史/列传/卷一/target.txt",
+      "source_raw_character_start": 4674,
+      "source_raw_character_end": 4702,
+      "target_raw_character_start": 7524,
+      "target_raw_character_end": 7570,
+      "source_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E6%98%8E%E5%8F%B2/%E5%88%97%E4%BC%A0/%E5%8D%B7%E4%B8%80/source.txt",
+      "target_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E6%98%8E%E5%8F%B2/%E5%88%97%E4%BC%A0/%E5%8D%B7%E4%B8%80/target.txt",
+      "classical_term": "女兄",
+      "source_verdicts": [
+        {
+          "is_true_kinship": true,
+          "classification": "true_standalone_nv_xiong",
+          "anchor_gender": "unclear",
+          "anchor_evidence": "",
+          "intertextual_lineage": "",
+          "verification_basis": "local-clause rule; anchor not inferred"
+        }
+      ],
+      "source_verified": true,
+      "matched_modern_categories": [
+        "elder_sister"
+      ],
+      "analysis_unit": "aligned sentence; categories nonexclusive"
+    },
+    {
+      "pair_id": "M3130_00531",
+      "doc_id": "M3130",
+      "work_title": "梁书",
+      "chapter_title": "列传/卷五十四",
+      "line_number": 531,
+      "source_verbatim": "有男弟佐治国。",
+      "target_verbatim": "卑弥呼有个弟弟帮助她治理国家。",
+      "source": "有男弟佐治国。",
+      "target": "卑弥呼有个弟弟帮助她治理国家。",
+      "source_raw_path": "data/raw/P6_Modern_Comparison/parallel/梁书/列传/卷五十四/source.txt",
+      "target_raw_path": "data/raw/P6_Modern_Comparison/parallel/梁书/列传/卷五十四/target.txt",
+      "source_raw_character_start": 13131,
+      "source_raw_character_end": 13138,
+      "target_raw_character_start": 20085,
+      "target_raw_character_end": 20100,
+      "source_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E6%A2%81%E4%B9%A6/%E5%88%97%E4%BC%A0/%E5%8D%B7%E4%BA%94%E5%8D%81%E5%9B%9B/source.txt",
+      "target_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E6%A2%81%E4%B9%A6/%E5%88%97%E4%BC%A0/%E5%8D%B7%E4%BA%94%E5%8D%81%E5%9B%9B/target.txt",
+      "classical_term": "男弟",
+      "source_verdicts": [
+        {
+          "is_true_kinship": true,
+          "classification": "true_kinship_female_anchor",
+          "anchor_gender": "female",
+          "anchor_evidence": "卑弥呼",
+          "intertextual_lineage": "Himiko_Sanguozhi_to_Liangshu_to_Suishu",
+          "verification_basis": "local-clause rule; anchor not inferred"
+        }
+      ],
+      "source_verified": true,
+      "matched_modern_categories": [
+        "brothers"
+      ],
+      "analysis_unit": "aligned sentence; categories nonexclusive"
+    },
+    {
+      "pair_id": "M3202_00007",
+      "doc_id": "M3202",
+      "work_title": "汉书",
+      "chapter_title": "传/卫青霍去病传",
+      "line_number": 7,
+      "source_verbatim": "子夫男弟步广，皆冒卫氏。",
+      "target_verbatim": "卫子夫的弟弟步广，都冒姓卫氏。",
+      "source": "子夫男弟步广，皆冒卫氏。",
+      "target": "卫子夫的弟弟步广，都冒姓卫氏。",
+      "source_raw_path": "data/raw/P6_Modern_Comparison/parallel/汉书/传/卫青霍去病传/source.txt",
+      "target_raw_path": "data/raw/P6_Modern_Comparison/parallel/汉书/传/卫青霍去病传/target.txt",
+      "source_raw_character_start": 111,
+      "source_raw_character_end": 123,
+      "target_raw_character_start": 139,
+      "target_raw_character_end": 154,
+      "source_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E6%B1%89%E4%B9%A6/%E4%BC%A0/%E5%8D%AB%E9%9D%92%E9%9C%8D%E5%8E%BB%E7%97%85%E4%BC%A0/source.txt",
+      "target_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E6%B1%89%E4%B9%A6/%E4%BC%A0/%E5%8D%AB%E9%9D%92%E9%9C%8D%E5%8E%BB%E7%97%85%E4%BC%A0/target.txt",
+      "classical_term": "男弟",
+      "source_verdicts": [
+        {
+          "is_true_kinship": true,
+          "classification": "true_kinship_female_anchor",
+          "anchor_gender": "female",
+          "anchor_evidence": "卫子夫",
+          "intertextual_lineage": "Wei_Zifu_Shiji_to_Qian_Hanshu",
+          "verification_basis": "local-clause rule; anchor not inferred"
+        }
+      ],
+      "source_verified": true,
+      "matched_modern_categories": [
+        "brothers"
+      ],
+      "analysis_unit": "aligned sentence; categories nonexclusive"
+    },
+    {
+      "pair_id": "M3249_00053",
+      "doc_id": "M3249",
+      "work_title": "汉书",
+      "chapter_title": "传/西域传下",
+      "line_number": 53,
+      "source_verbatim": "翁归靡既立，号肥王，复尚楚主解忧，生三男两女：长男曰元贵靡；次曰万年，为莎车王；次曰大乐，为左大将；长女弟史为龟兹王绛宾妻；小女素光为若呼翕侯妻。",
+      "target_verbatim": "翁归靡即位，号肥王，又娶解忧为妻，生了三个儿子、两个女儿：长子名元贵靡；次子名万年，为莎车王；三子名大乐，为左大将；长女名弟史，为龟兹王绛宾之妻；小女名素光，为若呼翎侯之妻。",
+      "source": "翁归靡既立，号肥王，复尚楚主解忧，生三男两女：长男曰元贵靡；次曰万年，为莎车王；次曰大乐，为左大将；长女弟史为龟兹王绛宾妻；小女素光为若呼翕侯妻。",
+      "target": "翁归靡即位，号肥王，又娶解忧为妻，生了三个儿子、两个女儿：长子名元贵靡；次子名万年，为莎车王；三子名大乐，为左大将；长女名弟史，为龟兹王绛宾之妻；小女名素光，为若呼翎侯之妻。",
+      "source_raw_path": "data/raw/P6_Modern_Comparison/parallel/汉书/传/西域传下/source.txt",
+      "target_raw_path": "data/raw/P6_Modern_Comparison/parallel/汉书/传/西域传下/target.txt",
+      "source_raw_character_start": 1162,
+      "source_raw_character_end": 1235,
+      "target_raw_character_start": 1568,
+      "target_raw_character_end": 1655,
+      "source_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E6%B1%89%E4%B9%A6/%E4%BC%A0/%E8%A5%BF%E5%9F%9F%E4%BC%A0%E4%B8%8B/source.txt",
+      "target_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E6%B1%89%E4%B9%A6/%E4%BC%A0/%E8%A5%BF%E5%9F%9F%E4%BC%A0%E4%B8%8B/target.txt",
+      "classical_term": "女弟",
+      "source_verdicts": [
+        {
+          "is_true_kinship": false,
+          "classification": "false_positive_cross_boundary",
+          "anchor_gender": "unclear",
+          "anchor_evidence": "长女 + 弟史",
+          "intertextual_lineage": "",
+          "verification_basis": "local-clause rule; anchor not inferred"
+        }
+      ],
+      "source_verified": false,
+      "matched_modern_categories": [],
+      "analysis_unit": "aligned sentence; categories nonexclusive"
+    }
+  ],
+  "nv_di_suspicious_source_pairs": [
+    {
+      "pair_id": "M0780_00108",
+      "doc_id": "M0780",
+      "work_title": "太平广记",
+      "chapter_title": "卷一百一十三·报应十",
+      "line_number": 108,
+      "source_verbatim": "其第一措行，昔者娶妻之始，夫妇为誓，有子无子，终不相弃。而其人本是祭酒，尝亦奉道供化，徒众中得一女弟子，因而奸之，遂弃本妻，妻尝诉冤。",
+      "target_verbatim": "第一个人的罪错，过去刚娶妻的时候，夫妇发誓，有子无子，始终不相背弃，而他本是祭酒，也曾奉道供化，在众徒中得到了一个女弟子，因而强奸了她，就抛弃了原妻，他的妻子曾经诉冤。",
+      "source": "其第一措行，昔者娶妻之始，夫妇为誓，有子无子，终不相弃。而其人本是祭酒，尝亦奉道供化，徒众中得一女弟子，因而奸之，遂弃本妻，妻尝诉冤。",
+      "target": "第一个人的罪错，过去刚娶妻的时候，夫妇发誓，有子无子，始终不相背弃，而他本是祭酒，也曾奉道供化，在众徒中得到了一个女弟子，因而强奸了她，就抛弃了原妻，他的妻子曾经诉冤。",
+      "source_raw_path": "data/raw/P6_Modern_Comparison/parallel/太平广记/卷一百一十三·报应十/source.txt",
+      "target_raw_path": "data/raw/P6_Modern_Comparison/parallel/太平广记/卷一百一十三·报应十/target.txt",
+      "source_raw_character_start": 2656,
+      "source_raw_character_end": 2723,
+      "target_raw_character_start": 3552,
+      "target_raw_character_end": 3636,
+      "source_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E5%A4%AA%E5%B9%B3%E5%B9%BF%E8%AE%B0/%E5%8D%B7%E4%B8%80%E7%99%BE%E4%B8%80%E5%8D%81%E4%B8%89%C2%B7%E6%8A%A5%E5%BA%94%E5%8D%81/source.txt",
+      "target_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E5%A4%AA%E5%B9%B3%E5%B9%BF%E8%AE%B0/%E5%8D%B7%E4%B8%80%E7%99%BE%E4%B8%80%E5%8D%81%E4%B8%89%C2%B7%E6%8A%A5%E5%BA%94%E5%8D%81/target.txt",
+      "source_verdicts": [
+        {
+          "is_true_kinship": false,
+          "classification": "false_positive_nv_dizi",
+          "anchor_gender": "unclear",
+          "anchor_evidence": "女弟子 = female disciple/performer",
+          "intertextual_lineage": "",
+          "verification_basis": "local-clause rule; anchor not inferred"
+        }
+      ],
+      "source_verified": false
+    },
+    {
+      "pair_id": "M0804_00135",
+      "doc_id": "M0804",
+      "work_title": "太平广记",
+      "chapter_title": "卷一百三十八·征应四",
+      "line_number": 135,
+      "source_verbatim": "后数月，忽有蜀僧诣门求食。临去，谓侯母曰： 女弟子当有后福，合得儿子力。 ",
+      "target_verbatim": "几个月后，忽然有个四川的和尚到弘实家门前要吃的，临走时对侯母说： 你应当有后福，全靠儿子的力量。 ",
+      "source": "后数月，忽有蜀僧诣门求食。临去，谓侯母曰： 女弟子当有后福，合得儿子力。",
+      "target": "几个月后，忽然有个四川的和尚到弘实家门前要吃的，临走时对侯母说： 你应当有后福，全靠儿子的力量。",
+      "source_raw_path": "data/raw/P6_Modern_Comparison/parallel/太平广记/卷一百三十八·征应四/source.txt",
+      "target_raw_path": "data/raw/P6_Modern_Comparison/parallel/太平广记/卷一百三十八·征应四/target.txt",
+      "source_raw_character_start": 2809,
+      "source_raw_character_end": 2846,
+      "target_raw_character_start": 4331,
+      "target_raw_character_end": 4380,
+      "source_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E5%A4%AA%E5%B9%B3%E5%B9%BF%E8%AE%B0/%E5%8D%B7%E4%B8%80%E7%99%BE%E4%B8%89%E5%8D%81%E5%85%AB%C2%B7%E5%BE%81%E5%BA%94%E5%9B%9B/source.txt",
+      "target_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E5%A4%AA%E5%B9%B3%E5%B9%BF%E8%AE%B0/%E5%8D%B7%E4%B8%80%E7%99%BE%E4%B8%89%E5%8D%81%E5%85%AB%C2%B7%E5%BE%81%E5%BA%94%E5%9B%9B/target.txt",
+      "source_verdicts": [
+        {
+          "is_true_kinship": false,
+          "classification": "false_positive_nv_dizi",
+          "anchor_gender": "unclear",
+          "anchor_evidence": "女弟子 = female disciple/performer",
+          "intertextual_lineage": "",
+          "verification_basis": "local-clause rule; anchor not inferred"
+        }
+      ],
+      "source_verified": false
+    },
+    {
+      "pair_id": "M0976_00057",
+      "doc_id": "M0976",
+      "work_title": "太平广记",
+      "chapter_title": "卷三百六十八·精怪一",
+      "line_number": 57,
+      "source_verbatim": "于是持骨低儿女弟妹甥侄妻妾等，吞之于腹中。",
+      "target_verbatim": "于是把勃都骨低的儿女、弟妹、甥侄、妻妾等，吞到肚子里去。",
+      "source": "于是持骨低儿女弟妹甥侄妻妾等，吞之于腹中。",
+      "target": "于是把勃都骨低的儿女、弟妹、甥侄、妻妾等，吞到肚子里去。",
+      "source_raw_path": "data/raw/P6_Modern_Comparison/parallel/太平广记/卷三百六十八·精怪一/source.txt",
+      "target_raw_path": "data/raw/P6_Modern_Comparison/parallel/太平广记/卷三百六十八·精怪一/target.txt",
+      "source_raw_character_start": 990,
+      "source_raw_character_end": 1011,
+      "target_raw_character_start": 1492,
+      "target_raw_character_end": 1520,
+      "source_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E5%A4%AA%E5%B9%B3%E5%B9%BF%E8%AE%B0/%E5%8D%B7%E4%B8%89%E7%99%BE%E5%85%AD%E5%8D%81%E5%85%AB%C2%B7%E7%B2%BE%E6%80%AA%E4%B8%80/source.txt",
+      "target_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E5%A4%AA%E5%B9%B3%E5%B9%BF%E8%AE%B0/%E5%8D%B7%E4%B8%89%E7%99%BE%E5%85%AD%E5%8D%81%E5%85%AB%C2%B7%E7%B2%BE%E6%80%AA%E4%B8%80/target.txt",
+      "source_verdicts": [
+        {
+          "is_true_kinship": false,
+          "classification": "false_positive_cross_boundary",
+          "anchor_gender": "unclear",
+          "anchor_evidence": "女 belongs to preceding constituent",
+          "intertextual_lineage": "",
+          "verification_basis": "local-clause rule; anchor not inferred"
+        }
+      ],
+      "source_verified": false
+    },
+    {
+      "pair_id": "M0983_00162",
+      "doc_id": "M0983",
+      "work_title": "太平广记",
+      "chapter_title": "卷三百四十九·鬼三十",
+      "line_number": 162,
+      "source_verbatim": "鬼曰：我女子也，女弟兄三人，俱未笄而殁，父母葬我于郡城之北久矣。",
+      "target_verbatim": "鬼说：我是女子，我有姊妹三人。都未成年就死了，父母把我们埋在县城北已经很久了。",
+      "source": "鬼曰：我女子也，女弟兄三人，俱未笄而殁，父母葬我于郡城之北久矣。",
+      "target": "鬼说：我是女子，我有姊妹三人。都未成年就死了，父母把我们埋在县城北已经很久了。",
+      "source_raw_path": "data/raw/P6_Modern_Comparison/parallel/太平广记/卷三百四十九·鬼三十/source.txt",
+      "target_raw_path": "data/raw/P6_Modern_Comparison/parallel/太平广记/卷三百四十九·鬼三十/target.txt",
+      "source_raw_character_start": 3554,
+      "source_raw_character_end": 3586,
+      "target_raw_character_start": 5456,
+      "target_raw_character_end": 5495,
+      "source_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E5%A4%AA%E5%B9%B3%E5%B9%BF%E8%AE%B0/%E5%8D%B7%E4%B8%89%E7%99%BE%E5%9B%9B%E5%8D%81%E4%B9%9D%C2%B7%E9%AC%BC%E4%B8%89%E5%8D%81/source.txt",
+      "target_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E5%A4%AA%E5%B9%B3%E5%B9%BF%E8%AE%B0/%E5%8D%B7%E4%B8%89%E7%99%BE%E5%9B%9B%E5%8D%81%E4%B9%9D%C2%B7%E9%AC%BC%E4%B8%89%E5%8D%81/target.txt",
+      "source_verdicts": [
+        {
+          "is_true_kinship": false,
+          "classification": "false_positive_cross_boundary",
+          "anchor_gender": "unclear",
+          "anchor_evidence": "女 + 弟兄三人",
+          "intertextual_lineage": "",
+          "verification_basis": "local-clause rule; anchor not inferred"
+        }
+      ],
+      "source_verified": false
+    },
+    {
+      "pair_id": "M1018_00026",
+      "doc_id": "M1018",
+      "work_title": "太平广记",
+      "chapter_title": "卷二十六·神仙二十六",
+      "line_number": 26,
+      "source_verbatim": "二京受道箓者，文武中外男女弟子千余人。",
+      "target_verbatim": "二京之中接受道家符箓图诀的，文的武的，宫内的宫外的，男的女的，共有弟子一千多人。",
+      "source": "二京受道箓者，文武中外男女弟子千余人。",
+      "target": "二京之中接受道家符箓图诀的，文的武的，宫内的宫外的，男的女的，共有弟子一千多人。",
+      "source_raw_path": "data/raw/P6_Modern_Comparison/parallel/太平广记/卷二十六·神仙二十六/source.txt",
+      "target_raw_path": "data/raw/P6_Modern_Comparison/parallel/太平广记/卷二十六·神仙二十六/target.txt",
+      "source_raw_character_start": 468,
+      "source_raw_character_end": 487,
+      "target_raw_character_start": 733,
+      "target_raw_character_end": 773,
+      "source_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E5%A4%AA%E5%B9%B3%E5%B9%BF%E8%AE%B0/%E5%8D%B7%E4%BA%8C%E5%8D%81%E5%85%AD%C2%B7%E7%A5%9E%E4%BB%99%E4%BA%8C%E5%8D%81%E5%85%AD/source.txt",
+      "target_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E5%A4%AA%E5%B9%B3%E5%B9%BF%E8%AE%B0/%E5%8D%B7%E4%BA%8C%E5%8D%81%E5%85%AD%C2%B7%E7%A5%9E%E4%BB%99%E4%BA%8C%E5%8D%81%E5%85%AD/target.txt",
+      "source_verdicts": [
+        {
+          "is_true_kinship": false,
+          "classification": "false_positive_nv_dizi",
+          "anchor_gender": "unclear",
+          "anchor_evidence": "女弟子 = female disciple/performer",
+          "intertextual_lineage": "",
+          "verification_basis": "local-clause rule; anchor not inferred"
+        }
+      ],
+      "source_verified": false
+    },
+    {
+      "pair_id": "M1076_00122",
+      "doc_id": "M1076",
+      "work_title": "太平广记",
+      "chapter_title": "卷二百五十二·诙谐八",
+      "line_number": 122,
+      "source_verbatim": "妇女列次礼拜，俳优王舍城飘言曰：女弟子勤苦礼拜，愿后身面孔，一切似和尚。",
+      "target_verbatim": "妇女们排着队依次向他行礼。艺人王舍城道：女弟子们勤苦礼拜，希望他们下跪时的后身，完全像个和尚。",
+      "source": "妇女列次礼拜，俳优王舍城飘言曰：女弟子勤苦礼拜，愿后身面孔，一切似和尚。",
+      "target": "妇女们排着队依次向他行礼。艺人王舍城道：女弟子们勤苦礼拜，希望他们下跪时的后身，完全像个和尚。",
+      "source_raw_path": "data/raw/P6_Modern_Comparison/parallel/太平广记/卷二百五十二·诙谐八/source.txt",
+      "target_raw_path": "data/raw/P6_Modern_Comparison/parallel/太平广记/卷二百五十二·诙谐八/target.txt",
+      "source_raw_character_start": 2492,
+      "source_raw_character_end": 2528,
+      "target_raw_character_start": 3342,
+      "target_raw_character_end": 3389,
+      "source_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E5%A4%AA%E5%B9%B3%E5%B9%BF%E8%AE%B0/%E5%8D%B7%E4%BA%8C%E7%99%BE%E4%BA%94%E5%8D%81%E4%BA%8C%C2%B7%E8%AF%99%E8%B0%90%E5%85%AB/source.txt",
+      "target_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E5%A4%AA%E5%B9%B3%E5%B9%BF%E8%AE%B0/%E5%8D%B7%E4%BA%8C%E7%99%BE%E4%BA%94%E5%8D%81%E4%BA%8C%C2%B7%E8%AF%99%E8%B0%90%E5%85%AB/target.txt",
+      "source_verdicts": [
+        {
+          "is_true_kinship": false,
+          "classification": "false_positive_nv_dizi",
+          "anchor_gender": "unclear",
+          "anchor_evidence": "女弟子 = female disciple/performer",
+          "intertextual_lineage": "",
+          "verification_basis": "local-clause rule; anchor not inferred"
+        }
+      ],
+      "source_verified": false
+    },
+    {
+      "pair_id": "M3249_00053",
+      "doc_id": "M3249",
+      "work_title": "汉书",
+      "chapter_title": "传/西域传下",
+      "line_number": 53,
+      "source_verbatim": "翁归靡既立，号肥王，复尚楚主解忧，生三男两女：长男曰元贵靡；次曰万年，为莎车王；次曰大乐，为左大将；长女弟史为龟兹王绛宾妻；小女素光为若呼翕侯妻。",
+      "target_verbatim": "翁归靡即位，号肥王，又娶解忧为妻，生了三个儿子、两个女儿：长子名元贵靡；次子名万年，为莎车王；三子名大乐，为左大将；长女名弟史，为龟兹王绛宾之妻；小女名素光，为若呼翎侯之妻。",
+      "source": "翁归靡既立，号肥王，复尚楚主解忧，生三男两女：长男曰元贵靡；次曰万年，为莎车王；次曰大乐，为左大将；长女弟史为龟兹王绛宾妻；小女素光为若呼翕侯妻。",
+      "target": "翁归靡即位，号肥王，又娶解忧为妻，生了三个儿子、两个女儿：长子名元贵靡；次子名万年，为莎车王；三子名大乐，为左大将；长女名弟史，为龟兹王绛宾之妻；小女名素光，为若呼翎侯之妻。",
+      "source_raw_path": "data/raw/P6_Modern_Comparison/parallel/汉书/传/西域传下/source.txt",
+      "target_raw_path": "data/raw/P6_Modern_Comparison/parallel/汉书/传/西域传下/target.txt",
+      "source_raw_character_start": 1162,
+      "source_raw_character_end": 1235,
+      "target_raw_character_start": 1568,
+      "target_raw_character_end": 1655,
+      "source_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E6%B1%89%E4%B9%A6/%E4%BC%A0/%E8%A5%BF%E5%9F%9F%E4%BC%A0%E4%B8%8B/source.txt",
+      "target_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E6%B1%89%E4%B9%A6/%E4%BC%A0/%E8%A5%BF%E5%9F%9F%E4%BC%A0%E4%B8%8B/target.txt",
+      "source_verdicts": [
+        {
+          "is_true_kinship": false,
+          "classification": "false_positive_cross_boundary",
+          "anchor_gender": "unclear",
+          "anchor_evidence": "长女 + 弟史",
+          "intertextual_lineage": "",
+          "verification_basis": "local-clause rule; anchor not inferred"
+        }
+      ],
+      "source_verified": false
+    },
+    {
+      "pair_id": "M3260_00004",
+      "doc_id": "M3260",
+      "work_title": "汉书",
+      "chapter_title": "传/霍光金日磾传",
+      "line_number": 4,
+      "source_verbatim": "久之，少皃女弟子夫得幸于武帝，立为皇后，去病以皇后姊子贵幸。",
+      "target_verbatim": "过了一段时间，少儿的妹妹子夫得宠于汉武帝，被立为皇后，霍去病由于是皇后姐姐的儿子而地位尊贵并受到皇帝的宠幸。",
+      "source": "久之，少皃女弟子夫得幸于武帝，立为皇后，去病以皇后姊子贵幸。",
+      "target": "过了一段时间，少儿的妹妹子夫得宠于汉武帝，被立为皇后，霍去病由于是皇后姐姐的儿子而地位尊贵并受到皇帝的宠幸。",
+      "source_raw_path": "data/raw/P6_Modern_Comparison/parallel/汉书/传/霍光金日磾传/source.txt",
+      "target_raw_path": "data/raw/P6_Modern_Comparison/parallel/汉书/传/霍光金日磾传/target.txt",
+      "source_raw_character_start": 70,
+      "source_raw_character_end": 100,
+      "target_raw_character_start": 96,
+      "target_raw_character_end": 150,
+      "source_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E6%B1%89%E4%B9%A6/%E4%BC%A0/%E9%9C%8D%E5%85%89%E9%87%91%E6%97%A5%E7%A3%BE%E4%BC%A0/source.txt",
+      "target_url": "https://raw.githubusercontent.com/NiuTrans/Classical-Modern/main/%E5%8F%8C%E8%AF%AD%E6%95%B0%E6%8D%AE/%E6%B1%89%E4%B9%A6/%E4%BC%A0/%E9%9C%8D%E5%85%89%E9%87%91%E6%97%A5%E7%A3%BE%E4%BC%A0/target.txt",
+      "source_verdicts": [
+        {
+          "is_true_kinship": true,
+          "classification": "true_nv_di",
+          "anchor_gender": "unclear",
+          "anchor_evidence": "",
+          "intertextual_lineage": "",
+          "verification_basis": "local-clause rule; anchor not inferred"
+        }
+      ],
+      "source_verified": true
+    }
+  ],
+  "method": "Sentence-level rendering-category cooccurrence, NOT lexical word alignment; categories can sum above 100%. Dedicated terms retain compound occurrences."
+}

@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-06",
+  "scope": "Submission packaging and verification; final paper prose and PDF unchanged",
+  "paper_sha256": "c2fc32aa17a30dfb5e8b72f747b93501af40e0adf8945d7f016642e049ca6782",
+  "archive_count": 40,
+  "restored_files_byte_verified": 11975,
+  "source_dataset_inventory_coverage": "all raw and all processed files; exact 11975-file set",
+  "corpus_recount": {
+    "raw_files_sha256_verified": 11775,
+    "documents": 13833,
+    "cleaned_cjk_recounted": 60298912,
+    "historical_cjk": 37144775,
+    "modern_translation_cjk": 23154137,
+    "aligned_pairs": 809138,
+    "token_document_coverage": 13833
+  },
+  "shared_pipeline_integrity_checks": {
+    "all_csv_rows": {
+      "results/collocations_compare_Early_vs_Middle.csv": 1234,
+      "results/collocations_compare_Early_vs_P5_Official.csv": 613,
+      "results/collocations_compare_Early_vs_P5_Vernacular.csv": 1332,
+      "results/collocations_compare_historical_vs_Early.csv": 2891,
+      "results/collocations_compare_historical_vs_Middle.csv": 2891,
+      "results/collocations_compare_historical_vs_P5_Official.csv": 2891,
+      "results/collocations_compare_historical_vs_P5_Vernacular.csv": 2891,
+      "results/collocations_compare_Middle_vs_P5_Official.csv": 1084,
+      "results/collocations_compare_Middle_vs_P5_Vernacular.csv": 1772,
+      "results/collocations_compare_P5_Official_vs_P5_Vernacular.csv": 992,
+      "results/collocations_Early_h3.csv": 366,
+      "results/collocations_Early_h5.csv": 527,
+      "results/collocations_Early_h8.csv": 675,
+      "results/collocations_historical_h3.csv": 2220,
+      "results/collocations_historical_h5.csv": 2891,
+      "results/collocations_historical_h8.csv": 3354,
+      "results/collocations_Middle_h3.csv": 759,
+      "results/collocations_Middle_h5.csv": 1022,
+      "results/collocations_Middle_h8.csv": 1239,
+      "results/collocations_P5_Official_h3.csv": 144,
+      "results/collocations_P5_Official_h5.csv": 177,
+      "results/collocations_P5_Official_h8.csv": 186,
+      "results/collocations_P5_Vernacular_h3.csv": 672,
+      "results/collocations_P5_Vernacular_h5.csv": 861,
+      "results/collocations_P5_Vernacular_h8.csv": 941,
+      "results/corpus_strata.csv": 24,
+      "results/frequencies.csv": 341,
+      "results/frequency_by_document.csv": 13833,
+      "results/parallel_translation_stats.csv": 45,
+      "results/rare_term_retention_audit.csv": 112,
+      "results/tokenization_exact_audit.csv": 27666,
+      "results/work_selection.csv": 56,
+      "data/corpus_manifest.csv": 13833,
+      "data/raw_download_manifest.csv": 11775,
+      "data/kwic_samples/all_hits_兄弟.csv": 525,
+      "data/kwic_samples/all_hits_女兄.csv": 40,
+      "data/kwic_samples/all_hits_女弟.csv": 267,
+      "data/kwic_samples/stratified_kwic_sample.csv": 140
+    },
+    "figures": [
+      {
+        "file": "figures/fig1_diachronic_frequency.png",
+        "pixels": [
+          3334,
+          2669
+        ],
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "sha256": "0543795a4df46ead234d98a1c8f2737800d6d9c84531bd91b3a533731e4c54c9"
+      },
+      {
+        "file": "figures/fig2_genre_bifurcation.png",
+        "pixels": [
+          3333,
+          2434
+        ],
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "sha256": "663dac3b3223d89661a1bcbe92aca702a0493c61ef01b23cae674b3d95e3c971"
+      },
+      {
+        "file": "figures/fig3_collocation_profiles.png",
+        "pixels": [
+          4534,
+          1774
+        ],
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "sha256": "4f7fd750e6703c375337fc4afb9b3a4ada9e0cff99cdbfed61d3a2d92d1a9eff"
+      }
+    ],
+    "unarchived_data_files_under_20MB": true,
+    "raw_hashes_verified": true,
+    "passage_offsets_verified": true,
+    "token_audit_mismatches": 0,
+    "p6_modern_comparison_only": true,
+    "git_blob_hashes_verified": true,
+    "processed_shards_under_18MB": true,
+    "parallel_pair_offsets_verified": 809138,
+    "table_sha256": {
+      "results/collocations_compare_Early_vs_Middle.csv": "d4dc1084e9322faf0dd30908e360d8b4cb3aef94e68e1b59888d63fd4eff95f0",
+      "results/collocations_compare_Early_vs_P5_Official.csv": "db9adc5135164c6097f1414d10d455ccd6f9d952232db61dc0cc41c642949236",
+      "results/collocations_compare_Early_vs_P5_Vernacular.csv": "e6876816b0b1f7aa71548e43e340e361830b4cca2b8bd94063c22bdabf01240e",
+      "results/collocations_compare_historical_vs_Early.csv": "c89fff20db803615479782d6ca443036e805829301a2dca1ffa590199d11fe94",
+      "results/collocations_compare_historical_vs_Middle.csv": "cb7d25d364d236d107bd7d760f74854c484f3fc73ee8f44529905c789ab68397",
+      "results/collocations_compare_historical_vs_P5_Official.csv": "9662d8783e610272ed1d51fe28f3e931d29b7ca512467241380e43708cad4ccb",
+      "results/collocations_compare_historical_vs_P5_Vernacular.csv": "834ed5d798fae6a28e49bd60d6fe772fdacf7f2f391a68e8fbfaa096bcd14b54",
+      "results/collocations_compare_Middle_vs_P5_Official.csv": "1588736c392adb2e39c7c6c1f4de79c41298698404e67cd0053a840bcc9a9aac",
+      "results/collocations_compare_Middle_vs_P5_Vernacular.csv": "ffe4b2a8ac0e7c174c7fc688590de723f1c62cbc2cc7ae0d6a2b04d1ba1a6831",
+      "results/collocations_compare_P5_Official_vs_P5_Vernacular.csv": "eccf24473aaa7829fb2ad9495daa90cf6855c95ae5175c2ad699e561fcb94501",
+      "results/collocations_Early_h3.csv": "d9eafed3f5b95351cdfb25652631f978635d7be647e90256bf441b350cef9879",
+      "results/collocations_Early_h5.csv": "f45ac1ca6210a164d163b33efd104e5a0cefccebc4d2f287d43c339e378a109a",
+      "results/collocations_Early_h8.csv": "05f5ff1a4573882520f23cf01535e6d40edaf9bcf0eeb3f6a2f96904a64c4db7",
+      "results/collocations_historical_h3.csv": "585d736a70f3ba44b1e57cdc7e1ab60ded6cdc1eb308b9c483ed50e602dff6ca",
+      "results/collocations_historical_h5.csv": "63f5748c2a674dd501d1fde4ca087d1903c1432eb0913d11ee848a0af1142c8e",
+      "results/collocations_historical_h8.csv": "e0ab7e8dbcaf7414cfc6a8abf36662ca35c6f5a1a8b81c167fb24a296c62564e",
+      "results/collocations_Middle_h3.csv": "01971c0c28ef77951fcd86c1c5215302e983cc9b4f0cf97d07ca62ff5186dff4",
+      "results/collocations_Middle_h5.csv": "d807fc389b84ce2585330cbb9ce25c1f6834b1990309155811f9bb290796bbd0",
+      "results/collocations_Middle_h8.csv": "a0111c56051e7587c72fe7fbf28ab5f1a6dc398736dba6a8d8770761d52180e5",
+      "results/collocations_P5_Official_h3.csv": "5cd5ba75bcad0668344020829f41ab47f414668e1c7c6550eb6b5621ba27aef1",
+      "results/collocations_P5_Official_h5.csv": "b654f4c550dc53bf23fa5f8787089cf02a1846ecf2e29d4d662df24965296e63",
+      "results/collocations_P5_Official_h8.csv": "fe7e091bafa8ccfd9c90eb2222154ed3e10d3e3ffe0f559e275a1006c2a176bc",
+      "results/collocations_P5_Vernacular_h3.csv": "375ebe52dedd78abf47d7b15164266dea59052c21333271a2a0cacf276ad5b8c",
+      "results/collocations_P5_Vernacular_h5.csv": "91188f835a4f0901e3dc2d0dc28f5ec1ac89194d300a4e63b3f88aa3698740db",
+      "results/collocations_P5_Vernacular_h8.csv": "4ddf23eb5a9ae9a5b3be9dd112168b822421a138c351a96ab6ba3fda7e76e622",
+      "results/corpus_strata.csv": "e75928ce5e2837f58e59f4a718a4ba00ec18a46755a6858b41e5bee0cb4a040c",
+      "results/frequencies.csv": "ab339897eca03459b35d759380143a8bb8ad205085c4b39a9846a0869bec23de",
+      "results/frequency_by_document.csv": "9955b3cfdd8f4e6c50675e3d0ede985af6c0cff1c1b9abc47a285c311ed423c3",
+      "results/parallel_translation_stats.csv": "8280ae698078f67feade1ff6bd7b1bc49807d1af801510543bbe4fd86708e7e0",
+      "results/rare_term_retention_audit.csv": "2f3d1f9c7a5081badc7ca7a9098ed2d1a0d27771d40ccae800369764806f1830",
+      "results/tokenization_exact_audit.csv": "93c726421ea51220e93fb5e8bc33b1bed35d5defcafa6bd34501b95f6d20271f",
+      "results/work_selection.csv": "22bf357186f13f2aa49b974e075673ed27f30cb8c78e9972e8d2bd7fe1de8b27",
+      "data/corpus_manifest.csv": "adb122f3ac21aded8877836c998f429fbd8d7738595e61f002c11491313f9812",
+      "data/raw_download_manifest.csv": "90a392b535c67bf043fdc1c11ba6f95f1d3a90d9f69a278b3a0b37c59465bb5e",
+      "data/kwic_samples/all_hits_兄弟.csv": "3509d39ab8500c16d0f736ad552220cf342a28e6562e7858221d551c56636a51",
+      "data/kwic_samples/all_hits_女兄.csv": "3dfc549841482c76a921a1751a3c3836aac2d2396be4f0b1e2fca2e5de5bf3cc",
+      "data/kwic_samples/all_hits_女弟.csv": "80d362219f70a864dcaeb574e1a9e023c7631f5e67d997ef1e97db5fad537b3f",
+      "data/kwic_samples/stratified_kwic_sample.csv": "1c73039688a26f26f4de95f2f29c6224fbd11fa9a6ccd4f17204a254b8cbbede"
+    }
+  },
+  "final_prefix_audit_checks": {
+    "raw_occurrences_rechecked": 468,
+    "cleaned_occurrences": 322,
+    "distinct_raw_files_sha256_rechecked": 144,
+    "required_provenance_fields": [
+      "raw_path",
+      "sha256",
+      "work_title",
+      "chapter_title",
+      "composition_period",
+      "subject_period",
+      "genre",
+      "raw_offset",
+      "verbatim_context",
+      "in_bracketed_commentary",
+      "in_cleaned_main_text",
+      "tokenized_as_single_token",
+      "is_true_kinship",
+      "classification",
+      "anchor_gender",
+      "intertextual_lineage"
+    ],
+    "csv_nonfinite_numeric_values": 0,
+    "canonical_collocation_zero_p_values": 0,
+    "bh_recomputation": "passed",
+    "audit_script_identity": "passed"
+  },
+  "final_figures_regenerated": {
+    "contrast_fig1_markedness_matrix.png": {
+      "identical_pixels_to_paper_figure": true,
+      "pixels": [
+        3634,
+        3000
+      ]
+    },
+    "contrast_fig2_genre_and_parallel.png": {
+      "identical_pixels_to_paper_figure": true,
+      "pixels": [
+        3813,
+        3630
+      ]
+    },
+    "contrast_fig3_collocation_and_anchors.png": {
+      "identical_pixels_to_paper_figure": true,
+      "pixels": [
+        5148,
+        2352
+      ]
+    }
+  },
+  "core_scripts_preserved_byte_for_byte": {
+    "01_build_corpus.py": "c5e811f2d365befcc1b07fce074c049f2247f642d3952b635a1f025520000578",
+    "02_frequency_and_kwic.py": "3928c5148e8cc263756bcb01ac4bc5775f1fd3ae7ea138445f8fe1a14a1f8325",
+    "03_collocation_analysis.py": "ba4b41c857e05bd8ea76300f1f71b2e7f78a7b8a44ff92a4a2098e405dbc7dd1",
+    "06_male_female_prefix_contrast.py": "2cb70246cbd33f2645c9c86a8683bd64c26e9dadfecbf9ef27a92f76557c94c2",
+    "common.py": "c380f7a46432cdb8876d0d9844b8fcb0ce0d273f0b08919ece7365b1ad565141",
+    "stopwords_classical.txt": "9c88f6269026b2426994e7f642c749f02c4a979d8f78b345150f8100c438b0b8"
+  },
+  "syntax_checked_python_files": 10,
+  "full_analytical_pipeline_rerun_in_packaging": false,
+  "executed_checks": [
+    "restore_dataset.py: all 40 archives and all 11975 members verified and restored",
+    "verify_submission.py --corpus-only: raw hashes, CJK recount, aligned pair count, token document coverage",
+    "05_generate_figures.py verify_and_summarize(): raw SHA256/Git blob identities, retained terms, primary passages and every aligned pair offset",
+    "07_generate_contrast_figures.py: final figures, raw/classified record offsets, statistical finite values and BH recomputation",
+    "PIL RGB pixel comparison: three regenerated final PNG figures match the figures used in the unchanged paper"
+  ]
+}

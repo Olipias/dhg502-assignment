@@ -1,0 +1,92 @@
+{
+  "figures": [
+    {
+      "name": "contrast_fig1_markedness_matrix",
+      "paths": [
+        "figures/contrast_fig1_markedness_matrix.png",
+        "figures/contrast_fig1_markedness_matrix.pdf"
+      ],
+      "png_dimensions": [
+        3634,
+        3000
+      ],
+      "png_dpi": 300,
+      "sha256": {
+        ".png": "11d372ec98e2fe1bd03fde6203ca0b8fa4246ede68bb4d786f3f8e7137f48fec",
+        ".pdf": "8831d987a35ec512d72b3d74eb4eb115e614afad87fd8d9fb63442e453908a18"
+      }
+    },
+    {
+      "name": "contrast_fig2_genre_and_parallel",
+      "paths": [
+        "figures/contrast_fig2_genre_and_parallel.png",
+        "figures/contrast_fig2_genre_and_parallel.pdf"
+      ],
+      "png_dimensions": [
+        3813,
+        3630
+      ],
+      "png_dpi": 300,
+      "sha256": {
+        ".png": "faf0067214c0595a628d826dfae6d866b67c1cd0ff205161e6796e25f5cef958",
+        ".pdf": "7b48ffed24ec22a8a7aca4471365775c3f4adb45929e2cfcaa259a02d9027bd7"
+      }
+    },
+    {
+      "name": "contrast_fig3_collocation_and_anchors",
+      "paths": [
+        "figures/contrast_fig3_collocation_and_anchors.png",
+        "figures/contrast_fig3_collocation_and_anchors.pdf"
+      ],
+      "png_dimensions": [
+        5148,
+        2352
+      ],
+      "png_dpi": 300,
+      "sha256": {
+        ".png": "c6f2133a4fca43a11316369bd5fe80fd6417db9a333a2cbd47fb93487e8bed20",
+        ".pdf": "5c232d9f6f9a86f2766909b25fa8ff5ad281d624eeac460b78b38c9b5d015306"
+      }
+    }
+  ],
+  "missing_glosses": [],
+  "nonfinite_numeric_values": 0,
+  "audit_validation": {
+    "raw_occurrences_rechecked": 468,
+    "cleaned_occurrences": 322,
+    "distinct_raw_files_sha256_rechecked": 144,
+    "required_provenance_fields": [
+      "raw_path",
+      "sha256",
+      "work_title",
+      "chapter_title",
+      "composition_period",
+      "subject_period",
+      "genre",
+      "raw_offset",
+      "verbatim_context",
+      "in_bracketed_commentary",
+      "in_cleaned_main_text",
+      "tokenized_as_single_token",
+      "is_true_kinship",
+      "classification",
+      "anchor_gender",
+      "intertextual_lineage"
+    ],
+    "csv_nonfinite_numeric_values": 0,
+    "canonical_collocation_zero_p_values": 0,
+    "bh_recomputation": "passed",
+    "audit_script_identity": "passed"
+  },
+  "script_sha256": "300ed18032eab48037edb4afb85aa09ac1f488dfb4a3f7a01a7ab0a7a79bccf6",
+  "font": "Noto Serif CJK SC + DejaVu Serif",
+  "palette": [
+    "#0072B2",
+    "#D55E00",
+    "#009E73",
+    "#CC79A7",
+    "#E69F00",
+    "#56B4E9",
+    "#555555"
+  ]
+}

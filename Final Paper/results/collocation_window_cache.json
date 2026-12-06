@@ -1,0 +1,74 @@
+{
+  "input_signature": "a89737aef6d4a2c00e5b79730c34254603428a1f84eb592d3b94f75e95835064",
+  "origin": {
+    "kind": "outputs_of_interrupted_package_run",
+    "stage": {
+      "script": "03_collocation_analysis.py",
+      "sha256": "bef85c109a6978c7b0dbb07fdf5576282348f7562993e579ade9ccb21c47425a",
+      "exit_code": 1,
+      "elapsed_seconds": 872.4576945304871
+    }
+  },
+  "files": {
+    "collocations_historical_h3.csv": {
+      "sha256": "585d736a70f3ba44b1e57cdc7e1ab60ded6cdc1eb308b9c483ed50e602dff6ca",
+      "rows": 2220
+    },
+    "collocations_historical_h5.csv": {
+      "sha256": "63f5748c2a674dd501d1fde4ca087d1903c1432eb0913d11ee848a0af1142c8e",
+      "rows": 2891
+    },
+    "collocations_historical_h8.csv": {
+      "sha256": "e0ab7e8dbcaf7414cfc6a8abf36662ca35c6f5a1a8b81c167fb24a296c62564e",
+      "rows": 3354
+    },
+    "collocations_Early_h3.csv": {
+      "sha256": "d9eafed3f5b95351cdfb25652631f978635d7be647e90256bf441b350cef9879",
+      "rows": 366
+    },
+    "collocations_Early_h5.csv": {
+      "sha256": "f45ac1ca6210a164d163b33efd104e5a0cefccebc4d2f287d43c339e378a109a",
+      "rows": 527
+    },
+    "collocations_Early_h8.csv": {
+      "sha256": "05f5ff1a4573882520f23cf01535e6d40edaf9bcf0eeb3f6a2f96904a64c4db7",
+      "rows": 675
+    },
+    "collocations_Middle_h3.csv": {
+      "sha256": "01971c0c28ef77951fcd86c1c5215302e983cc9b4f0cf97d07ca62ff5186dff4",
+      "rows": 759
+    },
+    "collocations_Middle_h5.csv": {
+      "sha256": "d807fc389b84ce2585330cbb9ce25c1f6834b1990309155811f9bb290796bbd0",
+      "rows": 1022
+    },
+    "collocations_Middle_h8.csv": {
+      "sha256": "a0111c56051e7587c72fe7fbf28ab5f1a6dc398736dba6a8d8770761d52180e5",
+      "rows": 1239
+    },
+    "collocations_P5_Official_h3.csv": {
+      "sha256": "5cd5ba75bcad0668344020829f41ab47f414668e1c7c6550eb6b5621ba27aef1",
+      "rows": 144
+    },
+    "collocations_P5_Official_h5.csv": {
+      "sha256": "b654f4c550dc53bf23fa5f8787089cf02a1846ecf2e29d4d662df24965296e63",
+      "rows": 177
+    },
+    "collocations_P5_Official_h8.csv": {
+      "sha256": "fe7e091bafa8ccfd9c90eb2222154ed3e10d3e3ffe0f559e275a1006c2a176bc",
+      "rows": 186
+    },
+    "collocations_P5_Vernacular_h3.csv": {
+      "sha256": "375ebe52dedd78abf47d7b15164266dea59052c21333271a2a0cacf276ad5b8c",
+      "rows": 672
+    },
+    "collocations_P5_Vernacular_h5.csv": {
+      "sha256": "91188f835a4f0901e3dc2d0dc28f5ec1ac89194d300a4e63b3f88aa3698740db",
+      "rows": 861
+    },
+    "collocations_P5_Vernacular_h8.csv": {
+      "sha256": "4ddf23eb5a9ae9a5b3be9dd112168b822421a138c351a96ab6ba3fda7e76e622",
+      "rows": 941
+    }
+  }
+}

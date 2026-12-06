@@ -1,0 +1,60 @@
+﻿term,raw_path,sha256,work_title,chapter_title,composition_period,subject_period,genre,raw_offset,offset_unit,verbatim_context,in_bracketed_commentary,in_cleaned_main_text,tokenized_as_single_token,raw_role,doc_id,is_true_kinship,classification,anchor_gender,anchor_evidence,intertextual_lineage,verification_basis,cleaned_offset,historical_ordinal
+男弟,data/raw/P1_PreQin_Han/前汉书.txt,3fccbee46cbe1f7b0eb79a2e5151e6d4795c321a34ffcdf69c855636cdfedf29,前汉书,卫青霍去病传第二十五,P1_PreQin_Han,P1_PreQin_Han,official_historiography,742616,zero-based Unicode code points in immutable UTF-8-sig decoded raw,卫长君及姊子夫子夫自平阳公主家得幸武帝故青冒姓为卫氏【师古曰冒谓假称若人首之有覆冒也】卫媪长女君孺次女少儿次女则子夫子夫男弟歩广皆冒卫氏【师古曰言歩广及青二人皆不姓卫而冒称】青为侯家人少时归其父父使牧羊民母之子皆奴畜之不以为兄弟数【服防曰民母嫡,False,True,True,historical_raw,D012_0565,True,true_kinship_female_anchor,female,卫子夫,Wei_Zifu_Shiji_to_Qian_Hanshu,local-clause rule; anchor not inferred,108.0,
+男弟,data/raw/P1_PreQin_Han/史记.txt,5329b81243df51821f9bf15faacfce77bd5e697ee182c2cb92cb3396beb0b5b8,史记,卷一百一十一 卫将军骠骑列传第五十一,P1_PreQin_Han,P1_PreQin_Han,official_historiography,498639,zero-based Unicode code points in immutable UTF-8-sig decoded raw,"子夫自平阳公主家得幸天子，故冒姓为卫氏。字仲卿。长子更字长君。长君母号为卫媪。媪长女卫孺，次女少儿，次女即子夫。
+后子夫男弟步、广皆冒卫氏。
+青为侯家人，少时归其父，其父使牧羊。先母之子皆奴畜之，不以为兄弟数。
+青尝从入至甘泉居室，有一钳徒相青",False,True,True,historical_raw,D011_0217,True,true_kinship_female_anchor,female,卫子夫,Wei_Zifu_Shiji_to_Qian_Hanshu,local-clause rule; anchor not inferred,127.0,
+男弟,data/raw/P2_WeiJin_Nanbeichao/三国志.txt,1180137e666366039465d794f24ab0d5dd83a70e844e9ec209afdd078c1b15b4,三国志,魏志卷十八,P2_WeiJin_Nanbeichao,P2_WeiJin_Nanbeichao,official_historiography,289057,zero-based Unicode code points in immutable UTF-8-sig decoded raw,遂彊载还家会赦得免州郡叹贵刋石表闾【皇甫谧烈女传曰酒泉烈女厐娥亲者表氏厐子夏之妻禄福赵君安之女也君安为同县李夀所杀娥亲有男弟三人皆欲报讐夀深以为备会遭灾疫三人皆死夀闻大喜请会宗族共相庆贺云赵氏强壮已尽唯有女弱何足复忧防备懈弛娥亲子淯出行闻寿此言,True,False,False,historical_raw,D016_0067,True,true_kinship_female_anchor,female,赵娥亲,Zhao_Eqin_Sanguozhi_Pei_commentary,local-clause rule; anchor not inferred,,
+男弟,data/raw/P2_WeiJin_Nanbeichao/三国志.txt,1180137e666366039465d794f24ab0d5dd83a70e844e9ec209afdd078c1b15b4,三国志,魏志卷三十,P2_WeiJin_Nanbeichao,P2_WeiJin_Nanbeichao,official_historiography,444872,zero-based Unicode code points in immutable UTF-8-sig decoded raw,恭敬对应声曰噫比如然诺其国本亦以男子为王住七八十年倭国乱相攻伐歴年乃共立一女子为王名曰卑弥呼事鬼道能惑众年已长大无夫壻有男弟佐治国自为王以来少有见者以婢千人自侍唯有男子一人给饮食传辞出入居处宫室楼观城栅严设常有人持兵守卫女王国东渡海千余里复有国,False,True,True,historical_raw,D016_0115,True,true_kinship_female_anchor,female,卑弥呼,Himiko_Sanguozhi_to_Liangshu_to_Suishu,local-clause rule; anchor not inferred,8809.0,
+男兄,data/raw/P3_Sui_Tang_FiveDyn/旧唐书.txt,ff840f4e9f94cdee86f3e6db86b99ecb923fea56046d30803d2576459400c0fd,旧唐书,列传第一百四十九 北狄,P3_Sui_Tang_FiveDyn,P3_Sui_Tang_FiveDyn,official_historiography,2457783,zero-based Unicode code points in immutable UTF-8-sig decoded raw,"独能宣力！盖由上灵储祉，锡以太康；宗庙威灵，成兹克定。即宜备礼，告于清庙，仍颁示普天。  
+　　其后延陀西遁之众，共推夷男兄子咄摩支为伊特勿失可汗，率部落七万余口，西归故地。乃去可汗之号，遣使奉表，请居郁督军山北。诏兵部尚书崔敦礼就加绥抚。而诸",False,True,True,historical_raw,D032_0485,False,false_positive_proper_name_boundary,unclear,夷男 + 兄子咄摩支,,local-clause rule; anchor not inferred,2664.0,
+男弟,data/raw/P3_Sui_Tang_FiveDyn/梁书.txt,01c9040b60c0224463085c5150386ab3dbac92b624fa6f939975ff68be62b84c,梁书,列传第四十八　诸夷,P3_Sui_Tang_FiveDyn,P2_WeiJin_Nanbeichao,official_historiography,339802,zero-based Unicode code points in immutable UTF-8-sig decoded raw,"则灭其宗族。 
+　　汉灵帝光和中，倭国乱，相攻伐历年，乃共立一女子卑弥呼为王。弥呼无夫婿，挟鬼道，能惑众，故国人立之。有男弟佐治国。自为王，少有见者，以婢千人自侍，唯使一男子出入传教令。所处宫室，常有兵守卫。至魏景初三年，公孙渊诛后，卑弥呼始遣",False,True,True,historical_raw,D026_0111,True,true_kinship_female_anchor,female,卑弥呼,Himiko_Sanguozhi_to_Liangshu_to_Suishu,local-clause rule; anchor not inferred,12662.0,
+男弟,data/raw/P3_Sui_Tang_FiveDyn/隋书.txt,d2bb7d6980a4863a1f42510181c2ad57aa06cb4cdf7978370237da60a9359906,隋书,列传第四十六,P3_Sui_Tang_FiveDyn,P3_Sui_Tang_FiveDyn,official_historiography,824756,zero-based Unicode code points in immutable UTF-8-sig decoded raw,时，又遣使朝贡，谓之倭奴国。桓、灵之间，其国大乱，递相攻伐，历年无主。有女子名卑弥呼，能以鬼道惑众，于是国人共立为王。有男弟，佐卑弥理国。其王有侍婢千人，罕有见其面者，唯有男子二人给王饮食，通传言语。其王有宫室楼观，城栅皆持兵守卫，为法甚严。自,False,True,True,historical_raw,D029_0167,True,true_kinship_female_anchor,female,卑弥呼,Himiko_Sanguozhi_to_Liangshu_to_Suishu,local-clause rule; anchor not inferred,6440.0,
+女兄弟,data/raw/P4_Song_Yuan/夷坚志.txt,c606482f47b0604152022332519d71fcbf96e2270e1116d81a4fe8c19a33015c,夷坚志,夷坚志戊卷二,P4_Song_Yuan,P4_Song_Yuan,biji_anecdotes_prose,143387,zero-based Unicode code points in immutable UTF-8-sig decoded raw,"双瞽宛转床席间呻吟怨悔饮膳不能以时得凡十年乃絶命其为报应章显如此
+　　孙知县妻
+　　丹阳县外十里问土人孙知县娶同邑某氏女女兄弟三人孙妻居少其顔色絶艳性好梅妆不分寒暑着素衫衣红直系容仪意态全如圗画中人但每澡沐时必施重帏蔽障不许婢妾輙至虽揩背亦不假手",False,True,False,historical_raw,D044_0083,True,true_kinship_sisters_plural,unclear,,,local-clause rule; anchor not inferred,715.0,
+女兄弟,data/raw/P4_Song_Yuan/新唐书.txt,c9b7a46b1f4f1c3950c40a5e4b30f3ccb3bfd19acd2d638d38359d0db7f5f559,新唐书,列传第一百二十三　儒学上,P4_Song_Yuan,P3_Sui_Tang_FiveDyn,official_historiography,1686454,zero-based Unicode code points in immutable UTF-8-sig decoded raw,"，以雄敢闻。历左金吾卫大将军，遂客蓟门。生子从政，略涉儒学，有风操。事李宝臣，历定州刺史，封清江郡王。宝臣及张孝忠妻，其女兄弟也。 
+　　宝臣初倚任，晚稍疏忌，从政乃阖门谢交游不事。及惟岳知节度，与田悦谋拒天子命，从政谏曰：“上神断，绌诸侯，欲致",False,True,False,historical_raw,D036_0460,True,true_kinship_sisters_plural,unclear,,,local-clause rule; anchor not inferred,7902.0,
+女兄弟,data/raw/P4_Song_Yuan/新唐书.txt,c9b7a46b1f4f1c3950c40a5e4b30f3ccb3bfd19acd2d638d38359d0db7f5f559,新唐书,列传第一百三十一　外戚,P4_Song_Yuan,P3_Sui_Tang_FiveDyn,official_historiography,1769694,zero-based Unicode code points in immutable UTF-8-sig decoded raw,趣虢国第，郎官、御史白事者皆随以至。居同第，出骈骑，相调笑，施施若禽兽然，不以为羞，道路为耻骇。明年大选，因就第唱补，帷女兄弟观之，士之丑野蹇伛者，呼其名，辄笑于堂，声彻诸外，士大夫诟耻之。先是，有司已定注，则过门下，侍中、给事中按阅，有不可，黜,False,True,False,historical_raw,D036_0468,True,true_kinship_sisters_plural,unclear,,,local-clause rule; anchor not inferred,7823.0,
+女兄弟,data/raw/P5_Ming_Qing/元史.txt,37f82318c49ff13a65cefa7e576888b09eba1c2337ccdc6e7c474f06784f5f38,元史,卷二百一 列传第八十八,P5_Ming_Qing,P4_Song_Yuan,official_historiography,1850773,zero-based Unicode code points in immutable UTF-8-sig decoded raw,"但知守节而死，他皆不知也。”贼以刃胁之，许氏色不变。已而知其夫死，因恸哭仆地，骂声不绝口，且曰：“吾母居武昌，死于贼，吾女兄弟亦死贼，今吾夫又死焉。使我得报汝，当醢汝矣。”遂遇害。寺僧见许氏死状，哀其贞烈，贼退，与洙合葬之。
+
+　　张正蒙妻韩氏，",False,True,False,historical_raw,D046_0233,True,true_kinship_sisters_plural,unclear,,,local-clause rule; anchor not inferred,4079.0,
+女兄弟,data/raw/P5_Ming_Qing/清史稿.txt,fa21dbb3c70184e89b16ecdb861d803bd15ac20aacbf3577c6d764b6473f31d0,清史稿,清史稿 / 全文 / 原段落块96,P5_Ming_Qing,P5_Ming_Qing,official_historiography,2521150,zero-based Unicode code points in immutable UTF-8-sig decoded raw,"等甲喇章京。
+　　阿山，伊尔根觉罗氏，世居穆溪。父阿尔塔什，率阿山及诸子阿达海、济尔垓、噶赖，以七村附太祖。太祖妻以同族女兄弟，号“额驸”，而以阿山等属贝勒代善。代善置閒散，觖望，与诸弟及其子塞赫等逃之明。上收其孥，贝勒阿敏以兵追之，射殪阿山二子",False,True,False,historical_raw,D048_0096,True,true_kinship_sisters_plural,unclear,,,local-clause rule; anchor not inferred,16327.0,
+男弟,data/raw/P5_Ming_Qing/红楼梦.txt,ea4555f0a1231c053175a5b693ef841ff9b72b05536a3e0a1f049d7d2699e9b8,红楼梦,第七十四回　　 惑奸谗抄检大观园　矢孤介杜绝宁国府,P5_Ming_Qing,P5_Ming_Qing,vernacular_fiction_yulu,537915,zero-based Unicode code points in immutable UTF-8-sig decoded raw,”平儿笑道：“这也无妨。鸳鸯借东西看的是奶奶，并不为的是二爷。一则鸳鸯虽应名是他私情，其实他是回过老太太的。老太太因怕孙男弟女多， 这个也借，那个也要，到跟前撒个娇儿，和谁要去，因此只装不知道。纵闹了出来，究竟那也无碍。”凤姐儿道：“理固如此。,False,True,True,historical_raw,D056_0168,False,false_positive_compound_boundary,unclear,孙男 + 弟女,,local-clause rule; anchor not inferred,1646.0,
+女兄弟,data/raw/P5_Ming_Qing/聊斋志异.txt,dffbb174659f185967df3d047e9abd5814f4fbe85e97dc244e0eafc1b7d856ee,聊斋志异,聊斋志异 / 全文 / 原段落块12,P5_Ming_Qing,P5_Ming_Qing,biji_anecdotes_prose,309091,zero-based Unicode code points in immutable UTF-8-sig decoded raw,"俱去。
+
+    至水门内，一宅南向，径入。俄而翁媪男妇，纷出相迎，皆曰：“黄郎来也！”黄入参公姥。有两少年揖坐与语，是女兄弟大郎、三郎也。筵间味无多品，玉柈四枚，方儿已满。
+鸡蟹鹅鱼，皆脔切为个。少年以巨碗行酒，谈吐豪放。已而导入别院，俾夫妇同",False,True,False,historical_raw,D050_0012,False,false_positive_boundary,unclear,女 belongs to daughter/name constituent,,local-clause rule; anchor not inferred,246.0,
+男弟,data/raw/P6_Modern_Comparison/parallel/史记/七十列传/卫将军骠骑列传/source.txt,fb3b95c7852cb06d44019061e00ea906067b2b7a373c8ad7e679386558d57559,史记,七十列传/卫将军骠骑列传,P6_Modern_Comparison,P1_PreQin_Han,modern_comparison,112,zero-based Unicode code points in immutable UTF-8-sig decoded raw,"平阳公主家得幸天子，故冒姓为卫氏。字仲卿。
+长子更字长君。
+长君母号为卫媪。
+媪长女卫孺，次女少兒，次女卫子夫。
+後子夫男弟步、广皆冒卫氏。
+青为侯家人，少时归其父，其父使牧羊。
+先母之子皆奴畜之，不以为兄弟数。
+青尝从入至甘泉居室，有一钳徒相",False,False,False,parallel_source,,True,true_kinship_female_anchor,female,卫子夫,Wei_Zifu_Shiji_to_Qian_Hanshu,local-clause rule; anchor not inferred,,
+女兄弟,data/raw/P6_Modern_Comparison/parallel/周书/列传/卷二十三/target.txt,2f6c0a8a70c1cf60eb0501beb587cb08ef12a7a7e820f0a35f29d37b842f5e70,周书（现代译文）,列传/卷二十三,P6_Modern_Comparison,P2_WeiJin_Nanbeichao,modern_comparison,11159,zero-based Unicode code points in immutable UTF-8-sig decoded raw,"布篷车一辆载送他的灵柩。
+太祖和群臣都步行送出同州城门外。
+太祖亲自在车后把酒洒在地上祭奠，并说： 尚书平生做事，妻子儿女兄弟不知道的，我全都知道。
+衹有你了解我的心思，我了解你的心意。
+正想共同安定天下，你却不幸就舍弃我而离开人世，怎么办呢! ",False,True,False,parallel_target,M0747,False,false_positive_boundary,unclear,女 belongs to daughter/name constituent,,local-clause rule; anchor not inferred,11149.0,
+男弟,data/raw/P6_Modern_Comparison/parallel/梁书/列传/卷五十四/source.txt,da1baf561354a1bcbf1088bde5b8fe3b17da862f33b5c8bd9f8de1959c3bdd92,梁书,列传/卷五十四,P6_Modern_Comparison,P2_WeiJin_Nanbeichao,modern_comparison,13132,zero-based Unicode code points in immutable UTF-8-sig decoded raw,"重则灭其宗族。
+汉灵帝光和中，倭国乱，相攻伐历年，乃共立一女子卑弥呼为王。
+弥呼无夫婿，挟鬼道，能惑众，故国人立之。
+有男弟佐治国。
+自为王，少有见者，以婢千人自侍，唯使一男子出入传教令。
+所处宫室，常有兵守卫。
+至魏景初三年，公孙渊诛后，卑弥",False,False,False,parallel_source,,True,true_kinship_female_anchor,female,卑弥呼,Himiko_Sanguozhi_to_Liangshu_to_Suishu,local-clause rule; anchor not inferred,,
+男弟,data/raw/P6_Modern_Comparison/parallel/汉书/传/卫青霍去病传/source.txt,a602b2fad56e649ccc569876cc4b7ff291f04b75a2c729428070e6c1cd2f574f,前汉书,传/卫青霍去病传,P6_Modern_Comparison,P1_PreQin_Han,modern_comparison,113,zero-based Unicode code points in immutable UTF-8-sig decoded raw,"生青。
+青有同母兄卫长君及姊子夫，子夫自平阳公主家得幸武帝，故青冒姓为卫氏。
+卫媪长女君孺，次女少皃，次女则子夫。
+子夫男弟步广，皆冒卫氏。
+青为侯家人，少时归其父，父使牧羊。
+民母之子皆奴畜之，不以为兄弟数。
+青尝从人至甘泉居室，有一钳徒相青",False,False,False,parallel_source,,True,true_kinship_female_anchor,female,卫子夫,Wei_Zifu_Shiji_to_Qian_Hanshu,local-clause rule; anchor not inferred,,
+男弟,data/raw/P6_Modern_Comparison/parallel/资治通鉴/宋纪/宋纪十二/target.txt,9f6e8a862d3c9d331ebbe407b4ef795b7d866707ec7ceb9b0dcb1fb744697bf0,资治通鉴（现代译文）,宋纪/宋纪十二,P6_Modern_Comparison,P3_Sui_Tang_FiveDyn,modern_comparison,7018,zero-based Unicode code points in immutable UTF-8-sig decoded raw,"写。 
+刘道隆明白他的意思，就掐了一下蔡兴宗的手，说： 蔡公不要多言！ 
+壬寅，废帝立路氏为皇后。路皇后是太皇太后的路惠男弟弟路道庆的女儿。
+废帝对各位叔父是又忌恨又害怕，唯恐他们在外制造祸患，就把他们全都聚在建康，拘禁在殿内，殴打鞭笞欺辱，不",False,True,True,parallel_target,M3578,False,false_positive_proper_name_boundary,unclear,路惠男 + 弟弟,,local-clause rule; anchor not inferred,6986.0,

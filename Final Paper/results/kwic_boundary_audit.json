@@ -1,0 +1,41 @@
+{
+  "兄弟": {
+    "hits": 525,
+    "sample_size": 50,
+    "labels": {
+      "review_required": 387,
+      "rule_supported": 92,
+      "ambiguous_boundary": 46
+    },
+    "rule_supported_fraction": 0.17523809523809525,
+    "wilson_low": 0.14510945496898336,
+    "wilson_high": 0.21008499266902397,
+    "interpretation": "heuristic syntax support rate, not human-validated precision; cooccurrence does not prove female-inclusive reference"
+  },
+  "女弟": {
+    "hits": 267,
+    "sample_size": 50,
+    "labels": {
+      "rule_supported": 98,
+      "review_required": 138,
+      "ambiguous_boundary": 31
+    },
+    "rule_supported_fraction": 0.36704119850187267,
+    "wilson_low": 0.31149192833494804,
+    "wilson_high": 0.42636222700898735,
+    "interpretation": "heuristic syntax support rate, not human-validated precision; cooccurrence does not prove female-inclusive reference"
+  },
+  "女兄": {
+    "hits": 40,
+    "sample_size": 40,
+    "labels": {
+      "rule_supported": 15,
+      "review_required": 17,
+      "ambiguous_boundary": 8
+    },
+    "rule_supported_fraction": 0.375,
+    "wilson_low": 0.24222773535791714,
+    "wilson_high": 0.529678399454681,
+    "interpretation": "heuristic syntax support rate, not human-validated precision; cooccurrence does not prove female-inclusive reference"
+  }
+}

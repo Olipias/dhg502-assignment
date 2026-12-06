@@ -1,0 +1,24 @@
+{
+  "interpreter": "/usr/bin/python3",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "stages": [
+    {
+      "script": "01_build_corpus.py",
+      "sha256": "c5e811f2d365befcc1b07fce074c049f2247f642d3952b635a1f025520000578",
+      "exit_code": 0,
+      "elapsed_seconds": 394.35357117652893
+    },
+    {
+      "script": "02_frequency_and_kwic.py",
+      "sha256": "174de8f02f727ec2b8fc2de91743dfb3053125d647ef866b8a44d3388a7fc205",
+      "exit_code": 0,
+      "elapsed_seconds": 394.25458669662476
+    },
+    {
+      "script": "03_collocation_analysis.py",
+      "sha256": "bef85c109a6978c7b0dbb07fdf5576282348f7562993e579ade9ccb21c47425a",
+      "exit_code": 1,
+      "elapsed_seconds": 872.4576945304871
+    }
+  ]
+}

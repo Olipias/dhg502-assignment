@@ -1,0 +1,11 @@
+# Versions in the WSL environment used for the analysis (Python 3.14.4).
+qhchina==0.2.7
+jieba==0.42.1
+opencc-python-reimplemented==0.1.7
+numpy==2.5.3
+pandas==3.0.6
+scipy==1.18.1
+matplotlib==3.11.2
+scikit-learn==1.9.1
+pillow==12.3.0
+requests==2.32.5

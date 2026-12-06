@@ -1,0 +1,328 @@
+{
+  "pair_count": 809138,
+  "source_sentence_denominators": {
+    "姊": 709,
+    "兄弟": 2387,
+    "妹": 789,
+    "女弟": 133,
+    "女兄": 4
+  },
+  "cells": [
+    {
+      "classical_term": "女兄",
+      "modern_category": "elder_sister",
+      "aligned_sentence_count": 3,
+      "source_term_sentence_count": 4,
+      "fraction_of_source_sentences": 0.75
+    },
+    {
+      "classical_term": "女兄",
+      "modern_category": "younger_sister",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 4,
+      "fraction_of_source_sentences": 0.0
+    },
+    {
+      "classical_term": "女兄",
+      "modern_category": "sisters",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 4,
+      "fraction_of_source_sentences": 0.0
+    },
+    {
+      "classical_term": "女兄",
+      "modern_category": "brothers",
+      "aligned_sentence_count": 1,
+      "source_term_sentence_count": 4,
+      "fraction_of_source_sentences": 0.25
+    },
+    {
+      "classical_term": "女兄",
+      "modern_category": "elder_brother",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 4,
+      "fraction_of_source_sentences": 0.0
+    },
+    {
+      "classical_term": "女兄",
+      "modern_category": "younger_brother",
+      "aligned_sentence_count": 1,
+      "source_term_sentence_count": 4,
+      "fraction_of_source_sentences": 0.25
+    },
+    {
+      "classical_term": "女兄",
+      "modern_category": "retained_nv_xiong",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 4,
+      "fraction_of_source_sentences": 0.0
+    },
+    {
+      "classical_term": "女兄",
+      "modern_category": "retained_nv_di",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 4,
+      "fraction_of_source_sentences": 0.0
+    },
+    {
+      "classical_term": "女兄",
+      "modern_category": "no_listed_rendering",
+      "aligned_sentence_count": 1,
+      "source_term_sentence_count": 4,
+      "fraction_of_source_sentences": 0.25
+    },
+    {
+      "classical_term": "女弟",
+      "modern_category": "elder_sister",
+      "aligned_sentence_count": 3,
+      "source_term_sentence_count": 133,
+      "fraction_of_source_sentences": 0.022556390977443608
+    },
+    {
+      "classical_term": "女弟",
+      "modern_category": "younger_sister",
+      "aligned_sentence_count": 119,
+      "source_term_sentence_count": 133,
+      "fraction_of_source_sentences": 0.8947368421052632
+    },
+    {
+      "classical_term": "女弟",
+      "modern_category": "sisters",
+      "aligned_sentence_count": 3,
+      "source_term_sentence_count": 133,
+      "fraction_of_source_sentences": 0.022556390977443608
+    },
+    {
+      "classical_term": "女弟",
+      "modern_category": "brothers",
+      "aligned_sentence_count": 6,
+      "source_term_sentence_count": 133,
+      "fraction_of_source_sentences": 0.045112781954887216
+    },
+    {
+      "classical_term": "女弟",
+      "modern_category": "elder_brother",
+      "aligned_sentence_count": 3,
+      "source_term_sentence_count": 133,
+      "fraction_of_source_sentences": 0.022556390977443608
+    },
+    {
+      "classical_term": "女弟",
+      "modern_category": "younger_brother",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 133,
+      "fraction_of_source_sentences": 0.0
+    },
+    {
+      "classical_term": "女弟",
+      "modern_category": "retained_nv_xiong",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 133,
+      "fraction_of_source_sentences": 0.0
+    },
+    {
+      "classical_term": "女弟",
+      "modern_category": "retained_nv_di",
+      "aligned_sentence_count": 6,
+      "source_term_sentence_count": 133,
+      "fraction_of_source_sentences": 0.045112781954887216
+    },
+    {
+      "classical_term": "女弟",
+      "modern_category": "no_listed_rendering",
+      "aligned_sentence_count": 8,
+      "source_term_sentence_count": 133,
+      "fraction_of_source_sentences": 0.06015037593984962
+    },
+    {
+      "classical_term": "姊",
+      "modern_category": "elder_sister",
+      "aligned_sentence_count": 481,
+      "source_term_sentence_count": 709,
+      "fraction_of_source_sentences": 0.6784203102961918
+    },
+    {
+      "classical_term": "姊",
+      "modern_category": "younger_sister",
+      "aligned_sentence_count": 153,
+      "source_term_sentence_count": 709,
+      "fraction_of_source_sentences": 0.2157968970380818
+    },
+    {
+      "classical_term": "姊",
+      "modern_category": "sisters",
+      "aligned_sentence_count": 127,
+      "source_term_sentence_count": 709,
+      "fraction_of_source_sentences": 0.17912552891396333
+    },
+    {
+      "classical_term": "姊",
+      "modern_category": "brothers",
+      "aligned_sentence_count": 80,
+      "source_term_sentence_count": 709,
+      "fraction_of_source_sentences": 0.11283497884344147
+    },
+    {
+      "classical_term": "姊",
+      "modern_category": "elder_brother",
+      "aligned_sentence_count": 17,
+      "source_term_sentence_count": 709,
+      "fraction_of_source_sentences": 0.023977433004231313
+    },
+    {
+      "classical_term": "姊",
+      "modern_category": "younger_brother",
+      "aligned_sentence_count": 22,
+      "source_term_sentence_count": 709,
+      "fraction_of_source_sentences": 0.031029619181946404
+    },
+    {
+      "classical_term": "姊",
+      "modern_category": "retained_nv_xiong",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 709,
+      "fraction_of_source_sentences": 0.0
+    },
+    {
+      "classical_term": "姊",
+      "modern_category": "retained_nv_di",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 709,
+      "fraction_of_source_sentences": 0.0
+    },
+    {
+      "classical_term": "姊",
+      "modern_category": "no_listed_rendering",
+      "aligned_sentence_count": 85,
+      "source_term_sentence_count": 709,
+      "fraction_of_source_sentences": 0.11988716502115655
+    },
+    {
+      "classical_term": "妹",
+      "modern_category": "elder_sister",
+      "aligned_sentence_count": 19,
+      "source_term_sentence_count": 789,
+      "fraction_of_source_sentences": 0.024081115335868188
+    },
+    {
+      "classical_term": "妹",
+      "modern_category": "younger_sister",
+      "aligned_sentence_count": 738,
+      "source_term_sentence_count": 789,
+      "fraction_of_source_sentences": 0.935361216730038
+    },
+    {
+      "classical_term": "妹",
+      "modern_category": "sisters",
+      "aligned_sentence_count": 120,
+      "source_term_sentence_count": 789,
+      "fraction_of_source_sentences": 0.1520912547528517
+    },
+    {
+      "classical_term": "妹",
+      "modern_category": "brothers",
+      "aligned_sentence_count": 75,
+      "source_term_sentence_count": 789,
+      "fraction_of_source_sentences": 0.09505703422053231
+    },
+    {
+      "classical_term": "妹",
+      "modern_category": "elder_brother",
+      "aligned_sentence_count": 24,
+      "source_term_sentence_count": 789,
+      "fraction_of_source_sentences": 0.030418250950570342
+    },
+    {
+      "classical_term": "妹",
+      "modern_category": "younger_brother",
+      "aligned_sentence_count": 19,
+      "source_term_sentence_count": 789,
+      "fraction_of_source_sentences": 0.024081115335868188
+    },
+    {
+      "classical_term": "妹",
+      "modern_category": "retained_nv_xiong",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 789,
+      "fraction_of_source_sentences": 0.0
+    },
+    {
+      "classical_term": "妹",
+      "modern_category": "retained_nv_di",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 789,
+      "fraction_of_source_sentences": 0.0
+    },
+    {
+      "classical_term": "妹",
+      "modern_category": "no_listed_rendering",
+      "aligned_sentence_count": 48,
+      "source_term_sentence_count": 789,
+      "fraction_of_source_sentences": 0.060836501901140684
+    },
+    {
+      "classical_term": "兄弟",
+      "modern_category": "elder_sister",
+      "aligned_sentence_count": 12,
+      "source_term_sentence_count": 2387,
+      "fraction_of_source_sentences": 0.005027230833682447
+    },
+    {
+      "classical_term": "兄弟",
+      "modern_category": "younger_sister",
+      "aligned_sentence_count": 53,
+      "source_term_sentence_count": 2387,
+      "fraction_of_source_sentences": 0.022203602848764138
+    },
+    {
+      "classical_term": "兄弟",
+      "modern_category": "sisters",
+      "aligned_sentence_count": 40,
+      "source_term_sentence_count": 2387,
+      "fraction_of_source_sentences": 0.016757436112274822
+    },
+    {
+      "classical_term": "兄弟",
+      "modern_category": "brothers",
+      "aligned_sentence_count": 2241,
+      "source_term_sentence_count": 2387,
+      "fraction_of_source_sentences": 0.9388353581901969
+    },
+    {
+      "classical_term": "兄弟",
+      "modern_category": "elder_brother",
+      "aligned_sentence_count": 60,
+      "source_term_sentence_count": 2387,
+      "fraction_of_source_sentences": 0.025136154168412233
+    },
+    {
+      "classical_term": "兄弟",
+      "modern_category": "younger_brother",
+      "aligned_sentence_count": 80,
+      "source_term_sentence_count": 2387,
+      "fraction_of_source_sentences": 0.033514872224549644
+    },
+    {
+      "classical_term": "兄弟",
+      "modern_category": "retained_nv_xiong",
+      "aligned_sentence_count": 1,
+      "source_term_sentence_count": 2387,
+      "fraction_of_source_sentences": 0.00041893590280687055
+    },
+    {
+      "classical_term": "兄弟",
+      "modern_category": "retained_nv_di",
+      "aligned_sentence_count": 0,
+      "source_term_sentence_count": 2387,
+      "fraction_of_source_sentences": 0.0
+    },
+    {
+      "classical_term": "兄弟",
+      "modern_category": "no_listed_rendering",
+      "aligned_sentence_count": 138,
+      "source_term_sentence_count": 2387,
+      "fraction_of_source_sentences": 0.057813154587348134
+    }
+  ],
+  "method": "sentence-level category cooccurrence; nonexclusive categories; no causal or word-alignment claims"
+}

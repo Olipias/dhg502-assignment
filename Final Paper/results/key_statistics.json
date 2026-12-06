@@ -1,0 +1,1810 @@
+{
+  "corpus": {
+    "total_cjk": 60298912,
+    "historical_cjk": 37144775,
+    "raw_historical_cjk": 38233763,
+    "raw_historical_exact_counts": {
+      "女兄": 37,
+      "女弟": 265
+    },
+    "historical_processed_exact_counts": {
+      "女兄": 37,
+      "女弟": 260
+    },
+    "modern_translation_cjk": 23154137,
+    "documents": 13833,
+    "works": 56,
+    "by_composition": {
+      "P1_PreQin_Han": {
+        "sum": 2278748,
+        "count": 2121
+      },
+      "P2_WeiJin_Nanbeichao": {
+        "sum": 3420131,
+        "count": 1279
+      },
+      "P3_Sui_Tang_FiveDyn": {
+        "sum": 6593481,
+        "count": 1716
+      },
+      "P4_Song_Yuan": {
+        "sum": 12294036,
+        "count": 3098
+      },
+      "P5_Ming_Qing": {
+        "sum": 12558379,
+        "count": 1713
+      },
+      "P6_Modern_Comparison": {
+        "sum": 23154137,
+        "count": 3906
+      }
+    },
+    "aligned_pairs": 809138,
+    "parallel_books": [
+      "三国志",
+      "世说新语",
+      "仪礼",
+      "元史",
+      "北史",
+      "北齐书",
+      "南史",
+      "南齐书",
+      "史记",
+      "后汉书",
+      "周书",
+      "太平广记",
+      "孟子",
+      "宋书",
+      "宋史",
+      "容斋随笔",
+      "左传",
+      "搜神记",
+      "新五代史",
+      "新唐书",
+      "旧唐书",
+      "明史",
+      "晋书",
+      "梁书",
+      "梦溪笔谈",
+      "汉书",
+      "礼记",
+      "论衡",
+      "论语",
+      "资治通鉴",
+      "隋书",
+      "颜氏家训",
+      "魏书"
+    ],
+    "qingshigao": {
+      "publication_year": 1928,
+      "analysis_period": "P5_Ming_Qing",
+      "genre": "official_historiography",
+      "author_compiler": "赵尔巽等（1928年刊，清代正史体）",
+      "period_assignment_basis": "Qing dynastic-history style; actual 1928 publication retained explicitly"
+    }
+  },
+  "frequencies": [
+    {
+      "dimension": "composition_modern_only",
+      "period": "P1_PreQin_Han",
+      "genre": "",
+      "term": "女兄",
+      "count": 1,
+      "token_count": 1,
+      "denominator_cjk": 2278748,
+      "per_100k": 0.04388374668897131,
+      "ci_low": 0.0011110402723025924,
+      "ci_high": 0.24450458720924378,
+      "token_per_100k": 0.04388374668897131,
+      "token_ci_low": 0.0011110402723025924,
+      "token_ci_high": 0.24450458720924378
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P1_PreQin_Han",
+      "genre": "",
+      "term": "女弟",
+      "count": 65,
+      "token_count": 65,
+      "denominator_cjk": 2278748,
+      "per_100k": 2.852443534783135,
+      "ci_low": 2.2014556997629517,
+      "ci_high": 3.6356734406731928,
+      "token_per_100k": 2.852443534783135,
+      "token_ci_low": 2.2014556997629517,
+      "token_ci_high": 3.6356734406731928
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P1_PreQin_Han",
+      "genre": "",
+      "term": "姊",
+      "count": 247,
+      "token_count": 175,
+      "denominator_cjk": 2278748,
+      "per_100k": 10.839285432175915,
+      "ci_low": 9.529555602410564,
+      "ci_high": 12.278738626990881,
+      "token_per_100k": 7.679655670569979,
+      "token_ci_low": 6.583960173499755,
+      "token_ci_high": 8.90557790745718
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P1_PreQin_Han",
+      "genre": "",
+      "term": "姐",
+      "count": 4,
+      "token_count": 4,
+      "denominator_cjk": 2278748,
+      "per_100k": 0.17553498675588525,
+      "ci_low": 0.047827375981298714,
+      "ci_high": 0.4494392831240529,
+      "token_per_100k": 0.17553498675588525,
+      "token_ci_low": 0.047827375981298714,
+      "token_ci_high": 0.4494392831240529
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P1_PreQin_Han",
+      "genre": "",
+      "term": "妹",
+      "count": 115,
+      "token_count": 46,
+      "denominator_cjk": 2278748,
+      "per_100k": 5.046630869231701,
+      "ci_low": 4.166511358914998,
+      "ci_high": 6.057716062458006,
+      "token_per_100k": 2.0186523476926803,
+      "token_ci_low": 1.4779072283978691,
+      "token_ci_high": 2.692599344490308
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P1_PreQin_Han",
+      "genre": "",
+      "term": "姊妹",
+      "count": 69,
+      "token_count": 69,
+      "denominator_cjk": 2278748,
+      "per_100k": 3.0279785215390205,
+      "ci_low": 2.3559480274626603,
+      "ci_high": 3.832100613803952,
+      "token_per_100k": 3.0279785215390205,
+      "token_ci_low": 2.3559480274626603,
+      "token_ci_high": 3.832100613803952
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P1_PreQin_Han",
+      "genre": "",
+      "term": "姐妹",
+      "count": 0,
+      "token_count": 0,
+      "denominator_cjk": 2278748,
+      "per_100k": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.1618818515304867,
+      "token_per_100k": 0.0,
+      "token_ci_low": 0.0,
+      "token_ci_high": 0.1618818515304867
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P1_PreQin_Han",
+      "genre": "",
+      "term": "兄弟",
+      "count": 407,
+      "token_count": 389,
+      "denominator_cjk": 2278748,
+      "per_100k": 17.860684902411325,
+      "ci_low": 16.16741821943306,
+      "ci_high": 19.68308073414755,
+      "token_per_100k": 17.07077746200984,
+      "token_ci_low": 15.416323342481508,
+      "token_ci_high": 18.85440875326163
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P1_PreQin_Han",
+      "genre": "",
+      "term": "昆弟",
+      "count": 220,
+      "token_count": 218,
+      "denominator_cjk": 2278748,
+      "per_100k": 9.654424271573689,
+      "ci_low": 8.420740779990368,
+      "ci_high": 11.017990876201859,
+      "token_per_100k": 9.566656778195746,
+      "token_ci_low": 8.33878755405116,
+      "token_ci_high": 10.924422106676971
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P2_WeiJin_Nanbeichao",
+      "genre": "",
+      "term": "女兄",
+      "count": 1,
+      "token_count": 1,
+      "denominator_cjk": 3420131,
+      "per_100k": 0.029238646122034504,
+      "ci_low": 0.0007402584282382715,
+      "ci_high": 0.1629073094258348,
+      "token_per_100k": 0.029238646122034504,
+      "token_ci_low": 0.0007402584282382715,
+      "token_ci_high": 0.1629073094258348
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P2_WeiJin_Nanbeichao",
+      "genre": "",
+      "term": "女弟",
+      "count": 28,
+      "token_count": 28,
+      "denominator_cjk": 3420131,
+      "per_100k": 0.8186820914169662,
+      "ci_low": 0.5440083042391514,
+      "ci_high": 1.1832235649239222,
+      "token_per_100k": 0.8186820914169662,
+      "token_ci_low": 0.5440083042391514,
+      "token_ci_high": 1.1832235649239222
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P2_WeiJin_Nanbeichao",
+      "genre": "",
+      "term": "姊",
+      "count": 160,
+      "token_count": 136,
+      "denominator_cjk": 3420131,
+      "per_100k": 4.678183379525521,
+      "ci_low": 3.981382665947472,
+      "ci_high": 5.461847760397982,
+      "token_per_100k": 3.9764558725966928,
+      "token_ci_low": 3.336260023126685,
+      "token_ci_high": 4.703702129852267
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P2_WeiJin_Nanbeichao",
+      "genre": "",
+      "term": "姐",
+      "count": 24,
+      "token_count": 24,
+      "denominator_cjk": 3420131,
+      "per_100k": 0.7017275069288281,
+      "ci_low": 0.4496100545472224,
+      "ci_high": 1.044114906527066,
+      "token_per_100k": 0.7017275069288281,
+      "token_ci_low": 0.4496100545472224,
+      "token_ci_high": 1.044114906527066
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P2_WeiJin_Nanbeichao",
+      "genre": "",
+      "term": "妹",
+      "count": 199,
+      "token_count": 173,
+      "denominator_cjk": 3420131,
+      "per_100k": 5.818490578284867,
+      "ci_low": 5.038119692280259,
+      "ci_high": 6.685496578436103,
+      "token_per_100k": 5.058285779111969,
+      "token_ci_low": 4.332597670100125,
+      "token_ci_high": 5.870752904123775
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P2_WeiJin_Nanbeichao",
+      "genre": "",
+      "term": "姊妹",
+      "count": 24,
+      "token_count": 24,
+      "denominator_cjk": 3420131,
+      "per_100k": 0.7017275069288281,
+      "ci_low": 0.4496100545472224,
+      "ci_high": 1.044114906527066,
+      "token_per_100k": 0.7017275069288281,
+      "token_ci_low": 0.4496100545472224,
+      "token_ci_high": 1.044114906527066
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P2_WeiJin_Nanbeichao",
+      "genre": "",
+      "term": "姐妹",
+      "count": 0,
+      "token_count": 0,
+      "denominator_cjk": 3420131,
+      "per_100k": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.1078578409456812,
+      "token_per_100k": 0.0,
+      "token_ci_low": 0.0,
+      "token_ci_high": 0.1078578409456812
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P2_WeiJin_Nanbeichao",
+      "genre": "",
+      "term": "兄弟",
+      "count": 758,
+      "token_count": 750,
+      "denominator_cjk": 3420131,
+      "per_100k": 22.162893760502158,
+      "ci_low": 20.61301076806412,
+      "ci_high": 23.798437599307213,
+      "token_per_100k": 21.92898459152588,
+      "token_ci_low": 20.38745051775626,
+      "token_ci_high": 23.556184987941755
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P2_WeiJin_Nanbeichao",
+      "genre": "",
+      "term": "昆弟",
+      "count": 43,
+      "token_count": 43,
+      "denominator_cjk": 3420131,
+      "per_100k": 1.2572617832474837,
+      "ci_low": 0.9098865865654615,
+      "ci_high": 1.6935233711920283,
+      "token_per_100k": 1.2572617832474837,
+      "token_ci_low": 0.9098865865654615,
+      "token_ci_high": 1.6935233711920283
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P3_Sui_Tang_FiveDyn",
+      "genre": "",
+      "term": "女兄",
+      "count": 0,
+      "token_count": 0,
+      "denominator_cjk": 6593481,
+      "per_100k": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.05594737368794928,
+      "token_per_100k": 0.0,
+      "token_ci_low": 0.0,
+      "token_ci_high": 0.05594737368794928
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P3_Sui_Tang_FiveDyn",
+      "genre": "",
+      "term": "女弟",
+      "count": 6,
+      "token_count": 6,
+      "denominator_cjk": 6593481,
+      "per_100k": 0.09099897307658883,
+      "ci_low": 0.0333950193151516,
+      "ci_high": 0.19806645416159818,
+      "token_per_100k": 0.09099897307658883,
+      "token_ci_low": 0.0333950193151516,
+      "token_ci_high": 0.19806645416159818
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P3_Sui_Tang_FiveDyn",
+      "genre": "",
+      "term": "姊",
+      "count": 349,
+      "token_count": 281,
+      "denominator_cjk": 6593481,
+      "per_100k": 5.293106933954917,
+      "ci_low": 4.752284996921151,
+      "ci_high": 5.878614654265202,
+      "token_per_100k": 4.26178523908691,
+      "token_ci_low": 3.778007065320744,
+      "token_ci_high": 4.790338676492423
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P3_Sui_Tang_FiveDyn",
+      "genre": "",
+      "term": "姐",
+      "count": 16,
+      "token_count": 16,
+      "denominator_cjk": 6593481,
+      "per_100k": 0.24266392820423688,
+      "ci_low": 0.13870340194567216,
+      "ci_high": 0.39407101647158665,
+      "token_per_100k": 0.24266392820423688,
+      "token_ci_low": 0.13870340194567216,
+      "token_ci_high": 0.39407101647158665
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P3_Sui_Tang_FiveDyn",
+      "genre": "",
+      "term": "妹",
+      "count": 455,
+      "token_count": 383,
+      "denominator_cjk": 6593481,
+      "per_100k": 6.900755458307987,
+      "ci_low": 6.281167727308341,
+      "ci_high": 7.564931662629681,
+      "token_per_100k": 5.80876778138892,
+      "token_ci_low": 5.241518188876595,
+      "token_ci_high": 6.420667596272441
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P3_Sui_Tang_FiveDyn",
+      "genre": "",
+      "term": "姊妹",
+      "count": 63,
+      "token_count": 63,
+      "denominator_cjk": 6593481,
+      "per_100k": 0.9554892173041827,
+      "ci_low": 0.7342241495120292,
+      "ci_high": 1.2224857747658708,
+      "token_per_100k": 0.9554892173041827,
+      "token_ci_low": 0.7342241495120292,
+      "token_ci_high": 1.2224857747658708
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P3_Sui_Tang_FiveDyn",
+      "genre": "",
+      "term": "姐妹",
+      "count": 0,
+      "token_count": 0,
+      "denominator_cjk": 6593481,
+      "per_100k": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.05594737368794928,
+      "token_per_100k": 0.0,
+      "token_ci_low": 0.0,
+      "token_ci_high": 0.05594737368794928
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P3_Sui_Tang_FiveDyn",
+      "genre": "",
+      "term": "兄弟",
+      "count": 1418,
+      "token_count": 1391,
+      "denominator_cjk": 6593481,
+      "per_100k": 21.506090637100492,
+      "ci_low": 20.40115986039693,
+      "ci_high": 22.655311087458205,
+      "token_per_100k": 21.096595258255842,
+      "token_ci_low": 20.002373207127288,
+      "token_ci_high": 22.235110765680957
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P3_Sui_Tang_FiveDyn",
+      "genre": "",
+      "term": "昆弟",
+      "count": 85,
+      "token_count": 85,
+      "denominator_cjk": 6593481,
+      "per_100k": 1.2891521185850086,
+      "ci_low": 1.0297289247484673,
+      "ci_high": 1.5940565585750373,
+      "token_per_100k": 1.2891521185850086,
+      "token_ci_low": 1.0297289247484673,
+      "token_ci_high": 1.5940565585750373
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P4_Song_Yuan",
+      "genre": "",
+      "term": "女兄",
+      "count": 16,
+      "token_count": 16,
+      "denominator_cjk": 12294036,
+      "per_100k": 0.13014440497815363,
+      "ci_low": 0.07438877235792643,
+      "ci_high": 0.21134636011771024,
+      "token_per_100k": 0.13014440497815363,
+      "token_ci_low": 0.07438877235792643,
+      "token_ci_high": 0.21134636011771024
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P4_Song_Yuan",
+      "genre": "",
+      "term": "女弟",
+      "count": 91,
+      "token_count": 91,
+      "denominator_cjk": 12294036,
+      "per_100k": 0.7401963033132488,
+      "ci_low": 0.5959598906073731,
+      "ci_high": 0.9087970371694672,
+      "token_per_100k": 0.7401963033132488,
+      "token_ci_low": 0.5959598906073731,
+      "token_ci_high": 0.9087970371694672
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P4_Song_Yuan",
+      "genre": "",
+      "term": "姊",
+      "count": 433,
+      "token_count": 342,
+      "denominator_cjk": 12294036,
+      "per_100k": 3.5220329597212827,
+      "ci_low": 3.1980632486449942,
+      "ci_high": 3.8699253981908925,
+      "token_per_100k": 2.781836656408034,
+      "token_ci_low": 2.4947881923817756,
+      "token_ci_high": 3.092855068303286
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P4_Song_Yuan",
+      "genre": "",
+      "term": "姐",
+      "count": 34,
+      "token_count": 29,
+      "denominator_cjk": 12294036,
+      "per_100k": 0.2765568605785765,
+      "ci_low": 0.1915236654957922,
+      "ci_high": 0.3864604926746846,
+      "token_per_100k": 0.23588673402290347,
+      "token_ci_low": 0.1579770478754734,
+      "token_ci_high": 0.3387726979047938
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P4_Song_Yuan",
+      "genre": "",
+      "term": "妹",
+      "count": 576,
+      "token_count": 480,
+      "denominator_cjk": 12294036,
+      "per_100k": 4.685198579213531,
+      "ci_low": 4.310342523753126,
+      "ci_high": 5.083927108797223,
+      "token_per_100k": 3.904332149344609,
+      "token_ci_low": 3.5628185665158383,
+      "token_ci_high": 4.269749492907388
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P4_Song_Yuan",
+      "genre": "",
+      "term": "姊妹",
+      "count": 84,
+      "token_count": 84,
+      "denominator_cjk": 12294036,
+      "per_100k": 0.6832581261353066,
+      "ci_low": 0.544993440232207,
+      "ci_high": 0.8459200523724488,
+      "token_per_100k": 0.6832581261353066,
+      "token_ci_low": 0.544993440232207,
+      "token_ci_high": 0.8459200523724488
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P4_Song_Yuan",
+      "genre": "",
+      "term": "姐妹",
+      "count": 1,
+      "token_count": 1,
+      "denominator_cjk": 12294036,
+      "per_100k": 0.008134025311134602,
+      "ci_low": 0.00020593569096665957,
+      "ci_high": 0.04531988836651282,
+      "token_per_100k": 0.008134025311134602,
+      "token_ci_low": 0.00020593569096665957,
+      "token_ci_high": 0.04531988836651282
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P4_Song_Yuan",
+      "genre": "",
+      "term": "兄弟",
+      "count": 1587,
+      "token_count": 1546,
+      "denominator_cjk": 12294036,
+      "per_100k": 12.908698168770613,
+      "ci_low": 12.281337149509092,
+      "ci_high": 13.559800921350101,
+      "token_per_100k": 12.575203131014094,
+      "token_ci_low": 11.956100121643775,
+      "token_ci_high": 13.218050490270103
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P4_Song_Yuan",
+      "genre": "",
+      "term": "昆弟",
+      "count": 159,
+      "token_count": 158,
+      "denominator_cjk": 12294036,
+      "per_100k": 1.2933100244704017,
+      "ci_low": 1.1000955132444628,
+      "ci_high": 1.5106914437378534,
+      "token_per_100k": 1.285175999159267,
+      "token_ci_low": 1.0925949691753565,
+      "token_ci_high": 1.5019258843741143
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P5_Ming_Qing",
+      "genre": "",
+      "term": "女兄",
+      "count": 19,
+      "token_count": 19,
+      "denominator_cjk": 12558379,
+      "per_100k": 0.15129341135508015,
+      "ci_low": 0.0910885167931843,
+      "ci_high": 0.23626340287696038,
+      "token_per_100k": 0.15129341135508015,
+      "token_ci_low": 0.0910885167931843,
+      "token_ci_high": 0.23626340287696038
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P5_Ming_Qing",
+      "genre": "",
+      "term": "女弟",
+      "count": 70,
+      "token_count": 70,
+      "denominator_cjk": 12558379,
+      "per_100k": 0.557396778676611,
+      "ci_low": 0.4345181341313674,
+      "ci_high": 0.704237297122813,
+      "token_per_100k": 0.557396778676611,
+      "token_ci_low": 0.4345181341313674,
+      "token_ci_high": 0.704237297122813
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P5_Ming_Qing",
+      "genre": "",
+      "term": "姊",
+      "count": 719,
+      "token_count": 335,
+      "denominator_cjk": 12558379,
+      "per_100k": 5.725261198121191,
+      "ci_low": 5.314369406389065,
+      "ci_high": 6.159489245297815,
+      "token_per_100k": 2.6675417265237815,
+      "token_ci_low": 2.3895051109744805,
+      "token_ci_high": 2.969048056535227
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P5_Ming_Qing",
+      "genre": "",
+      "term": "姐",
+      "count": 3703,
+      "token_count": 2404,
+      "denominator_cjk": 12558379,
+      "per_100k": 29.486289591992723,
+      "ci_low": 28.544143179668705,
+      "ci_high": 30.451610752210016,
+      "token_per_100k": 19.142597941979613,
+      "token_ci_low": 18.38495570281517,
+      "token_ci_high": 19.923445684252275
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P5_Ming_Qing",
+      "genre": "",
+      "term": "妹",
+      "count": 1830,
+      "token_count": 576,
+      "denominator_cjk": 12558379,
+      "per_100k": 14.571944356831404,
+      "ci_low": 13.911881598837317,
+      "ci_high": 15.255235731455706,
+      "token_per_100k": 4.586579207396114,
+      "token_ci_low": 4.219613547206353,
+      "token_ci_high": 4.976914846806978
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P5_Ming_Qing",
+      "genre": "",
+      "term": "姊妹",
+      "count": 375,
+      "token_count": 375,
+      "denominator_cjk": 12558379,
+      "per_100k": 2.986054171481845,
+      "ci_low": 2.691440568367775,
+      "ci_high": 3.3041144867653216,
+      "token_per_100k": 2.986054171481845,
+      "token_ci_low": 2.691440568367775,
+      "token_ci_high": 3.3041144867653216
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P5_Ming_Qing",
+      "genre": "",
+      "term": "姐妹",
+      "count": 50,
+      "token_count": 38,
+      "denominator_cjk": 12558379,
+      "per_100k": 0.39814055619757927,
+      "ci_low": 0.2955075948692253,
+      "ci_high": 0.5248986884719502,
+      "token_per_100k": 0.3025868227101603,
+      "token_ci_low": 0.21412844480323576,
+      "token_ci_high": 0.4153240551130015
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P5_Ming_Qing",
+      "genre": "",
+      "term": "兄弟",
+      "count": 2018,
+      "token_count": 1966,
+      "denominator_cjk": 12558379,
+      "per_100k": 16.068952848134302,
+      "ci_low": 15.375432936939367,
+      "ci_high": 16.78569272867723,
+      "token_per_100k": 15.65488666968882,
+      "token_ci_low": 14.970459005374884,
+      "token_ci_high": 16.362536570866414
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P5_Ming_Qing",
+      "genre": "",
+      "term": "昆弟",
+      "count": 95,
+      "token_count": 95,
+      "denominator_cjk": 12558379,
+      "per_100k": 0.7564670567754007,
+      "ci_low": 0.6120270224630913,
+      "ci_high": 0.9247417491027744,
+      "token_per_100k": 0.7564670567754007,
+      "token_ci_low": 0.6120270224630913,
+      "token_ci_high": 0.9247417491027744
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P6_Modern_Comparison",
+      "genre": "",
+      "term": "女兄",
+      "count": 3,
+      "token_count": 3,
+      "denominator_cjk": 23154137,
+      "per_100k": 0.012956647876791953,
+      "ci_low": 0.002671972282515221,
+      "ci_high": 0.03786482333477738,
+      "token_per_100k": 0.012956647876791953,
+      "token_ci_low": 0.002671972282515221,
+      "token_ci_high": 0.03786482333477738
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P6_Modern_Comparison",
+      "genre": "",
+      "term": "女弟",
+      "count": 7,
+      "token_count": 7,
+      "denominator_cjk": 23154137,
+      "per_100k": 0.030232178379181227,
+      "ci_low": 0.012154903685332195,
+      "ci_high": 0.062289842034286905,
+      "token_per_100k": 0.030232178379181227,
+      "token_ci_low": 0.012154903685332195,
+      "token_ci_high": 0.062289842034286905
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P6_Modern_Comparison",
+      "genre": "",
+      "term": "姊",
+      "count": 204,
+      "token_count": 78,
+      "denominator_cjk": 23154137,
+      "per_100k": 0.8810520556218528,
+      "ci_low": 0.7642908970810572,
+      "ci_high": 1.0106065935840556,
+      "token_per_100k": 0.33687284479659074,
+      "token_ci_low": 0.26628400447410466,
+      "token_ci_high": 0.4204325561815143
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P6_Modern_Comparison",
+      "genre": "",
+      "term": "姐",
+      "count": 1262,
+      "token_count": 222,
+      "denominator_cjk": 23154137,
+      "per_100k": 5.450429873503815,
+      "ci_low": 5.1538302859981515,
+      "ci_high": 5.759648287626286,
+      "token_per_100k": 0.9587919428826046,
+      "token_ci_low": 0.8368075688826421,
+      "token_ci_high": 1.0935576905970101
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P6_Modern_Comparison",
+      "genre": "",
+      "term": "妹",
+      "count": 1742,
+      "token_count": 313,
+      "denominator_cjk": 23154137,
+      "per_100k": 7.5234935337905275,
+      "ci_low": 7.174301856195846,
+      "ci_high": 7.885286438086698,
+      "token_per_100k": 1.3518102618119603,
+      "token_ci_low": 1.2061833535168793,
+      "token_ci_high": 1.5101745659382417
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P6_Modern_Comparison",
+      "genre": "",
+      "term": "姊妹",
+      "count": 126,
+      "token_count": 126,
+      "denominator_cjk": 23154137,
+      "per_100k": 0.544179210825262,
+      "ci_low": 0.45331581527728193,
+      "ci_high": 0.647914679642947,
+      "token_per_100k": 0.544179210825262,
+      "token_ci_low": 0.45331581527728193,
+      "token_ci_high": 0.647914679642947
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P6_Modern_Comparison",
+      "genre": "",
+      "term": "姐妹",
+      "count": 100,
+      "token_count": 100,
+      "denominator_cjk": 23154137,
+      "per_100k": 0.4318882625597318,
+      "ci_low": 0.3514015281628641,
+      "ci_high": 0.525291846517218,
+      "token_per_100k": 0.4318882625597318,
+      "token_ci_low": 0.3514015281628641,
+      "token_ci_high": 0.525291846517218
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P6_Modern_Comparison",
+      "genre": "",
+      "term": "兄弟",
+      "count": 3900,
+      "token_count": 3790,
+      "denominator_cjk": 23154137,
+      "per_100k": 16.84364223982954,
+      "ci_low": 16.31911471079849,
+      "ci_high": 17.38073755567434,
+      "token_per_100k": 16.368565151013836,
+      "token_ci_low": 15.851546151651291,
+      "token_ci_high": 16.898152909168914
+    },
+    {
+      "dimension": "composition_modern_only",
+      "period": "P6_Modern_Comparison",
+      "genre": "",
+      "term": "昆弟",
+      "count": 15,
+      "token_count": 15,
+      "denominator_cjk": 23154137,
+      "per_100k": 0.06478323938395976,
+      "ci_low": 0.03625868730405852,
+      "ci_high": 0.1068501014375351,
+      "token_per_100k": 0.06478323938395976,
+      "token_ci_low": 0.03625868730405852,
+      "token_ci_high": 0.1068501014375351
+    }
+  ],
+  "historical_top_collocates": {
+    "兄弟": [
+      {
+        "collocate": "结为",
+        "obs_local": 74,
+        "p_value": 0.0,
+        "p_adj": 0.0,
+        "pmi": 8.405610802652616,
+        "log_dice": 8.594743521513742,
+        "ll": 741.6652547656854
+      },
+      {
+        "collocate": "们",
+        "obs_local": 90,
+        "p_value": 0.0,
+        "p_adj": 0.0,
+        "pmi": 5.672413678302322,
+        "log_dice": 8.543850965352004,
+        "ll": 535.7983437990885
+      },
+      {
+        "collocate": "父",
+        "obs_local": 371,
+        "p_value": 0.0,
+        "p_adj": 0.0,
+        "pmi": 3.7127850943722063,
+        "log_dice": 8.404986366300657,
+        "ll": 1232.3927528350612
+      },
+      {
+        "collocate": "张易之",
+        "obs_local": 45,
+        "p_value": 0.0,
+        "p_adj": 0.0,
+        "pmi": 7.9560717562619665,
+        "log_dice": 7.88614209891879,
+        "ll": 418.2253077115014
+      },
+      {
+        "collocate": "子侄",
+        "obs_local": 45,
+        "p_value": 1.9293057929026247e-08,
+        "p_adj": 2.399472750836878e-07,
+        "pmi": 7.435468501337189,
+        "log_dice": 7.8670576404694375,
+        "ll": 382.188413235677
+      }
+    ],
+    "女兄": [
+      {
+        "collocate": "适",
+        "obs_local": 3,
+        "p_value": 6.1564650404299925e-06,
+        "p_adj": 2.1637868985745804e-05,
+        "pmi": 6.474461664445486,
+        "log_dice": 4.3132076950746825,
+        "ll": 21.040241232362966
+      },
+      {
+        "collocate": "弟",
+        "obs_local": 6,
+        "p_value": 0.0,
+        "p_adj": 0.0,
+        "pmi": 5.295420487801521,
+        "log_dice": 3.1426021082987106,
+        "ll": 32.526823476832575
+      },
+      {
+        "collocate": "妻",
+        "obs_local": 3,
+        "p_value": 0.00016383555915111536,
+        "p_adj": 0.00042392942044137526,
+        "pmi": 4.871388560937586,
+        "log_dice": 2.7173941698210218,
+        "ll": 14.50749852110987
+      },
+      {
+        "collocate": "女",
+        "obs_local": 4,
+        "p_value": 2.425396474181607e-05,
+        "p_adj": 7.629745759889079e-05,
+        "pmi": 4.6306596044876756,
+        "log_dice": 2.477970250634394,
+        "ll": 18.07598091049369
+      }
+    ],
+    "女兄/女弟": [
+      {
+        "collocate": "扬古",
+        "obs_local": 8,
+        "p_value": 0.0,
+        "p_adj": 0.0,
+        "pmi": 10.082964623092392,
+        "log_dice": 9.285754482333878,
+        "ll": 96.40629391544724
+      },
+      {
+        "collocate": "媭",
+        "obs_local": 4,
+        "p_value": 0.0,
+        "p_adj": 0.0,
+        "pmi": 11.218124206374027,
+        "log_dice": 8.655704092084182,
+        "ll": 54.819351667846945
+      },
+      {
+        "collocate": "妊",
+        "obs_local": 4,
+        "p_value": 4.32441179532006e-08,
+        "p_adj": 3.7993046487454815e-07,
+        "pmi": 9.916954671653462,
+        "log_dice": 8.484300161715957,
+        "ll": 47.244773920813664
+      },
+      {
+        "collocate": "李夫人",
+        "obs_local": 4,
+        "p_value": 0.0,
+        "p_adj": 0.0,
+        "pmi": 9.835654569551615,
+        "log_dice": 8.468618539483689,
+        "ll": 46.781224339392004
+      },
+      {
+        "collocate": "昂纳",
+        "obs_local": 3,
+        "p_value": 2.1526797082111704e-13,
+        "p_adj": 2.6477960410997396e-12,
+        "pmi": 14.025479128431632,
+        "log_dice": 8.356143810225277,
+        "ll": 58.33551488949086
+      }
+    ],
+    "女弟": [
+      {
+        "collocate": "扬古",
+        "obs_local": 8,
+        "p_value": 0.0,
+        "p_adj": 0.0,
+        "pmi": 10.258616249741765,
+        "log_dice": 9.418799418075043,
+        "ll": 98.35754052754979
+      },
+      {
+        "collocate": "媭",
+        "obs_local": 4,
+        "p_value": 0.0,
+        "p_adj": 0.0,
+        "pmi": 11.393775833023401,
+        "log_dice": 8.830074998557688,
+        "ll": 55.794236379712785
+      },
+      {
+        "collocate": "妊",
+        "obs_local": 4,
+        "p_value": 1.1135441091436604e-07,
+        "p_adj": 5.990375510432253e-07,
+        "pmi": 10.092606298302837,
+        "log_dice": 8.638056226264759,
+        "ll": 48.21909492525819
+      },
+      {
+        "collocate": "李夫人",
+        "obs_local": 4,
+        "p_value": 4.641087636425567e-08,
+        "p_adj": 3.551584084895877e-07,
+        "pmi": 10.011306196200987,
+        "log_dice": 8.620621632928739,
+        "ll": 47.75549034598091
+      },
+      {
+        "collocate": "昂纳",
+        "obs_local": 3,
+        "p_value": 1.4936640339254334e-13,
+        "p_adj": 1.9417632441030636e-12,
+        "pmi": 14.201130755081005,
+        "log_dice": 8.546043511428854,
+        "ll": 59.06670152991966
+      }
+    ],
+    "妹": [
+      {
+        "collocate": "婿",
+        "obs_local": 57,
+        "p_value": 0.0,
+        "p_adj": 0.0,
+        "pmi": 7.4371228359732555,
+        "log_dice": 9.442183641291965,
+        "ll": 477.8648109175065
+      },
+      {
+        "collocate": "嫁",
+        "obs_local": 50,
+        "p_value": 0.0,
+        "p_adj": 0.0,
+        "pmi": 5.935462294298961,
+        "log_dice": 8.604594395433669,
+        "ll": 314.26507087378764
+      },
+      {
+        "collocate": "公主",
+        "obs_local": 73,
+        "p_value": 3.2452597165111285e-08,
+        "p_adj": 3.3823833665045565e-07,
+        "pmi": 5.537946328449125,
+        "log_dice": 8.509465035366304,
+        "ll": 419.17716098814026
+      },
+      {
+        "collocate": "娶",
+        "obs_local": 30,
+        "p_value": 0.0,
+        "p_adj": 0.0,
+        "pmi": 5.452623116570184,
+        "log_dice": 8.01624631198943,
+        "ll": 168.6348747588488
+      },
+      {
+        "collocate": "妃",
+        "obs_local": 42,
+        "p_value": 2.978221613769705e-08,
+        "p_adj": 3.2346905993967813e-07,
+        "pmi": 4.902080614231876,
+        "log_dice": 7.8310294776139315,
+        "ll": 204.78499554962747
+      }
+    ],
+    "姊": [
+      {
+        "collocate": "婿",
+        "obs_local": 25,
+        "p_value": 1.2053977682668915e-07,
+        "p_adj": 9.351865539090745e-07,
+        "pmi": 6.72834706615895,
+        "log_dice": 8.478949263099036,
+        "ll": 184.35285544763056
+      },
+      {
+        "collocate": "公主",
+        "obs_local": 58,
+        "p_value": 4.189324376291381e-08,
+        "p_adj": 4.0524183509223816e-07,
+        "pmi": 5.68636081927239,
+        "log_dice": 8.26575757376817,
+        "ll": 344.61522531042567
+      },
+      {
+        "collocate": "姑",
+        "obs_local": 40,
+        "p_value": 0.0,
+        "p_adj": 0.0,
+        "pmi": 5.2810344264372775,
+        "log_dice": 7.832581854168263,
+        "ll": 215.46928779139103
+      },
+      {
+        "collocate": "同产",
+        "obs_local": 8,
+        "p_value": 5.74398149044697e-08,
+        "p_adj": 5.280181742771128e-07,
+        "pmi": 8.111431419202503,
+        "log_dice": 7.55395059328345,
+        "ll": 74.54144808465031
+      },
+      {
+        "collocate": "贵妃",
+        "obs_local": 11,
+        "p_value": 1.0060483834894995e-07,
+        "p_adj": 8.13634758231945e-07,
+        "pmi": 6.151538180157859,
+        "log_dice": 7.5353614330519525,
+        "ll": 72.30895034189189
+      }
+    ],
+    "姊妹": [
+      {
+        "collocate": "们",
+        "obs_local": 77,
+        "p_value": 1.1272308264587139e-07,
+        "p_adj": 5.991537249994839e-07,
+        "pmi": 8.549759924462398,
+        "log_dice": 9.993573730840566,
+        "ll": 764.1271328824447
+      },
+      {
+        "collocate": "姑",
+        "obs_local": 67,
+        "p_value": 1.1159086910073057e-07,
+        "p_adj": 5.990375510432253e-07,
+        "pmi": 7.080544469068157,
+        "log_dice": 8.750939628201472,
+        "ll": 527.0283441948561
+      },
+      {
+        "collocate": "迎春",
+        "obs_local": 9,
+        "p_value": 4.0280232038725217e-08,
+        "p_adj": 3.3691759976577136e-07,
+        "pmi": 8.634505191699757,
+        "log_dice": 8.490444901936867,
+        "ll": 90.19926147163757
+      },
+      {
+        "collocate": "长殇",
+        "obs_local": 7,
+        "p_value": 6.268175434254175e-08,
+        "p_adj": 4.354105156330797e-07,
+        "pmi": 10.250975493679402,
+        "log_dice": 8.425811970873019,
+        "ll": 86.48902872135042
+      },
+      {
+        "collocate": "他们",
+        "obs_local": 17,
+        "p_value": 3.099537404516184e-08,
+        "p_adj": 2.8104208903134137e-07,
+        "pmi": 7.0703912480289235,
+        "log_dice": 8.306103127725681,
+        "ll": 133.22003328448864
+      }
+    ],
+    "姊妹/姐妹": [
+      {
+        "collocate": "们",
+        "obs_local": 91,
+        "p_value": 0.0,
+        "p_adj": 0.0,
+        "pmi": 8.697741264243518,
+        "log_dice": 10.212025705778188,
+        "ll": 922.6260068155821
+      },
+      {
+        "collocate": "姑",
+        "obs_local": 69,
+        "p_value": 0.0,
+        "p_adj": 0.0,
+        "pmi": 7.029952975665879,
+        "log_dice": 8.782375895572612,
+        "ll": 537.937230047165
+      },
+      {
+        "collocate": "迎春",
+        "obs_local": 9,
+        "p_value": 0.0,
+        "p_adj": 0.0,
+        "pmi": 8.541478431977081,
+        "log_dice": 8.42341068030385,
+        "ll": 89.03989934832771
+      },
+      {
+        "collocate": "长殇",
+        "obs_local": 7,
+        "p_value": 0.0,
+        "p_adj": 0.0,
+        "pmi": 10.157948733956728,
+        "log_dice": 8.343830548786425,
+        "ll": 85.58599555786958
+      },
+      {
+        "collocate": "他们",
+        "obs_local": 17,
+        "p_value": 0.0,
+        "p_adj": 0.0,
+        "pmi": 6.9773644883062484,
+        "log_dice": 8.274483369998858,
+        "ll": 131.03861035101983
+      }
+    ],
+    "姐": [
+      {
+        "collocate": "巧",
+        "obs_local": 105,
+        "p_value": 6.878747493832549e-08,
+        "p_adj": 4.620327189102971e-07,
+        "pmi": 7.373641357347922,
+        "log_dice": 9.755330361574774,
+        "ll": 872.8961532586595
+      },
+      {
+        "collocate": "笑",
+        "obs_local": 205,
+        "p_value": 0.0,
+        "p_adj": 0.0,
+        "pmi": 5.7918173408341165,
+        "log_dice": 9.219664291515857,
+        "ll": 1251.3729379727981
+      },
+      {
+        "collocate": "忙",
+        "obs_local": 71,
+        "p_value": 0.0,
+        "p_adj": 0.0,
+        "pmi": 6.47498856196586,
+        "log_dice": 9.055339486423474,
+        "ll": 499.9479016795058
+      },
+      {
+        "collocate": "尤",
+        "obs_local": 140,
+        "p_value": 8.363599990346415e-08,
+        "p_adj": 5.098488355697052e-07,
+        "pmi": 5.674161196968103,
+        "log_dice": 8.995177616543156,
+        "ll": 831.1989492725146
+      },
+      {
+        "collocate": "王夫人",
+        "obs_local": 41,
+        "p_value": 2.5261805647325275e-08,
+        "p_adj": 2.3702163733446933e-07,
+        "pmi": 6.349949574712715,
+        "log_dice": 8.515594605518537,
+        "ll": 281.4489040410416
+      }
+    ],
+    "姐妹": [
+      {
+        "collocate": "们",
+        "obs_local": 14,
+        "p_value": 0.0,
+        "p_adj": 0.0,
+        "pmi": 9.998601614098048,
+        "log_dice": 7.916330731908107,
+        "ll": 167.12612347771295
+      },
+      {
+        "collocate": "一处",
+        "obs_local": 4,
+        "p_value": 0.0,
+        "p_adj": 0.0,
+        "pmi": 9.264431038644405,
+        "log_dice": 7.149813162354226,
+        "ll": 43.47933886916057
+      },
+      {
+        "collocate": "这些",
+        "obs_local": 3,
+        "p_value": 1.1228309171329443e-07,
+        "p_adj": 5.991537249994839e-07,
+        "pmi": 8.750075483288608,
+        "log_dice": 6.639518664343244,
+        "ll": 30.456203421732305
+      },
+      {
+        "collocate": "我们",
+        "obs_local": 3,
+        "p_value": 1.2374082632993222e-06,
+        "p_adj": 5.155071490733469e-06,
+        "pmi": 7.2704275125899,
+        "log_dice": 5.196945215376022,
+        "ll": 24.32099390360678
+      },
+      {
+        "collocate": "叫",
+        "obs_local": 3,
+        "p_value": 9.955387790250292e-06,
+        "p_adj": 3.4101153732317665e-05,
+        "pmi": 6.237751132129561,
+        "log_dice": 4.175041259471477,
+        "ll": 20.064547189926422
+      }
+    ],
+    "昆弟": [
+      {
+        "collocate": "同母异父",
+        "obs_local": 6,
+        "p_value": 7.147010109258099e-22,
+        "p_adj": 9.63952988486186e-21,
+        "pmi": 12.307066674634747,
+        "log_dice": 8.332297068270908,
+        "ll": 94.49536301017454
+      },
+      {
+        "collocate": "长殇",
+        "obs_local": 6,
+        "p_value": 0.0,
+        "p_adj": 0.0,
+        "pmi": 10.066058575130953,
+        "log_dice": 8.238448767555521,
+        "ll": 72.4691513583816
+      },
+      {
+        "collocate": "祖父母",
+        "obs_local": 7,
+        "p_value": 8.649521876513688e-09,
+        "p_adj": 9.917770946253843e-08,
+        "pmi": 8.481096074409797,
+        "log_dice": 8.198176183915624,
+        "ll": 68.62714594879027
+      },
+      {
+        "collocate": "车师王",
+        "obs_local": 4,
+        "p_value": 1.1580270964373085e-08,
+        "p_adj": 1.2495112370558558e-07,
+        "pmi": 10.596573291829733,
+        "log_dice": 7.716911646975998,
+        "ll": 51.476453563124615
+      },
+      {
+        "collocate": "大功",
+        "obs_local": 8,
+        "p_value": 8.732050416071502e-09,
+        "p_adj": 9.917770946253843e-08,
+        "pmi": 6.345485437492819,
+        "log_dice": 7.436803727783262,
+        "ll": 54.65901844361452
+      }
+    ]
+  },
+  "parallel_translation": {
+    "pair_count": 809138,
+    "source_sentence_denominators": {
+      "姊": 709,
+      "兄弟": 2387,
+      "妹": 789,
+      "女弟": 133,
+      "女兄": 4
+    },
+    "cells": [
+      {
+        "classical_term": "女兄",
+        "modern_category": "elder_sister",
+        "aligned_sentence_count": 3,
+        "source_term_sentence_count": 4,
+        "fraction_of_source_sentences": 0.75
+      },
+      {
+        "classical_term": "女兄",
+        "modern_category": "younger_sister",
+        "aligned_sentence_count": 0,
+        "source_term_sentence_count": 4,
+        "fraction_of_source_sentences": 0.0
+      },
+      {
+        "classical_term": "女兄",
+        "modern_category": "sisters",
+        "aligned_sentence_count": 0,
+        "source_term_sentence_count": 4,
+        "fraction_of_source_sentences": 0.0
+      },
+      {
+        "classical_term": "女兄",
+        "modern_category": "brothers",
+        "aligned_sentence_count": 1,
+        "source_term_sentence_count": 4,
+        "fraction_of_source_sentences": 0.25
+      },
+      {
+        "classical_term": "女兄",
+        "modern_category": "elder_brother",
+        "aligned_sentence_count": 0,
+        "source_term_sentence_count": 4,
+        "fraction_of_source_sentences": 0.0
+      },
+      {
+        "classical_term": "女兄",
+        "modern_category": "younger_brother",
+        "aligned_sentence_count": 1,
+        "source_term_sentence_count": 4,
+        "fraction_of_source_sentences": 0.25
+      },
+      {
+        "classical_term": "女兄",
+        "modern_category": "retained_nv_xiong",
+        "aligned_sentence_count": 0,
+        "source_term_sentence_count": 4,
+        "fraction_of_source_sentences": 0.0
+      },
+      {
+        "classical_term": "女兄",
+        "modern_category": "retained_nv_di",
+        "aligned_sentence_count": 0,
+        "source_term_sentence_count": 4,
+        "fraction_of_source_sentences": 0.0
+      },
+      {
+        "classical_term": "女兄",
+        "modern_category": "no_listed_rendering",
+        "aligned_sentence_count": 1,
+        "source_term_sentence_count": 4,
+        "fraction_of_source_sentences": 0.25
+      },
+      {
+        "classical_term": "女弟",
+        "modern_category": "elder_sister",
+        "aligned_sentence_count": 3,
+        "source_term_sentence_count": 133,
+        "fraction_of_source_sentences": 0.022556390977443608
+      },
+      {
+        "classical_term": "女弟",
+        "modern_category": "younger_sister",
+        "aligned_sentence_count": 119,
+        "source_term_sentence_count": 133,
+        "fraction_of_source_sentences": 0.8947368421052632
+      },
+      {
+        "classical_term": "女弟",
+        "modern_category": "sisters",
+        "aligned_sentence_count": 3,
+        "source_term_sentence_count": 133,
+        "fraction_of_source_sentences": 0.022556390977443608
+      },
+      {
+        "classical_term": "女弟",
+        "modern_category": "brothers",
+        "aligned_sentence_count": 6,
+        "source_term_sentence_count": 133,
+        "fraction_of_source_sentences": 0.045112781954887216
+      },
+      {
+        "classical_term": "女弟",
+        "modern_category": "elder_brother",
+        "aligned_sentence_count": 3,
+        "source_term_sentence_count": 133,
+        "fraction_of_source_sentences": 0.022556390977443608
+      },
+      {
+        "classical_term": "女弟",
+        "modern_category": "younger_brother",
+        "aligned_sentence_count": 0,
+        "source_term_sentence_count": 133,
+        "fraction_of_source_sentences": 0.0
+      },
+      {
+        "classical_term": "女弟",
+        "modern_category": "retained_nv_xiong",
+        "aligned_sentence_count": 0,
+        "source_term_sentence_count": 133,
+        "fraction_of_source_sentences": 0.0
+      },
+      {
+        "classical_term": "女弟",
+        "modern_category": "retained_nv_di",
+        "aligned_sentence_count": 6,
+        "source_term_sentence_count": 133,
+        "fraction_of_source_sentences": 0.045112781954887216
+      },
+      {
+        "classical_term": "女弟",
+        "modern_category": "no_listed_rendering",
+        "aligned_sentence_count": 8,
+        "source_term_sentence_count": 133,
+        "fraction_of_source_sentences": 0.06015037593984962
+      },
+      {
+        "classical_term": "姊",
+        "modern_category": "elder_sister",
+        "aligned_sentence_count": 481,
+        "source_term_sentence_count": 709,
+        "fraction_of_source_sentences": 0.6784203102961918
+      },
+      {
+        "classical_term": "姊",
+        "modern_category": "younger_sister",
+        "aligned_sentence_count": 153,
+        "source_term_sentence_count": 709,
+        "fraction_of_source_sentences": 0.2157968970380818
+      },
+      {
+        "classical_term": "姊",
+        "modern_category": "sisters",
+        "aligned_sentence_count": 127,
+        "source_term_sentence_count": 709,
+        "fraction_of_source_sentences": 0.17912552891396333
+      },
+      {
+        "classical_term": "姊",
+        "modern_category": "brothers",
+        "aligned_sentence_count": 80,
+        "source_term_sentence_count": 709,
+        "fraction_of_source_sentences": 0.11283497884344147
+      },
+      {
+        "classical_term": "姊",
+        "modern_category": "elder_brother",
+        "aligned_sentence_count": 17,
+        "source_term_sentence_count": 709,
+        "fraction_of_source_sentences": 0.023977433004231313
+      },
+      {
+        "classical_term": "姊",
+        "modern_category": "younger_brother",
+        "aligned_sentence_count": 22,
+        "source_term_sentence_count": 709,
+        "fraction_of_source_sentences": 0.031029619181946404
+      },
+      {
+        "classical_term": "姊",
+        "modern_category": "retained_nv_xiong",
+        "aligned_sentence_count": 0,
+        "source_term_sentence_count": 709,
+        "fraction_of_source_sentences": 0.0
+      },
+      {
+        "classical_term": "姊",
+        "modern_category": "retained_nv_di",
+        "aligned_sentence_count": 0,
+        "source_term_sentence_count": 709,
+        "fraction_of_source_sentences": 0.0
+      },
+      {
+        "classical_term": "姊",
+        "modern_category": "no_listed_rendering",
+        "aligned_sentence_count": 85,
+        "source_term_sentence_count": 709,
+        "fraction_of_source_sentences": 0.11988716502115655
+      },
+      {
+        "classical_term": "妹",
+        "modern_category": "elder_sister",
+        "aligned_sentence_count": 19,
+        "source_term_sentence_count": 789,
+        "fraction_of_source_sentences": 0.024081115335868188
+      },
+      {
+        "classical_term": "妹",
+        "modern_category": "younger_sister",
+        "aligned_sentence_count": 738,
+        "source_term_sentence_count": 789,
+        "fraction_of_source_sentences": 0.935361216730038
+      },
+      {
+        "classical_term": "妹",
+        "modern_category": "sisters",
+        "aligned_sentence_count": 120,
+        "source_term_sentence_count": 789,
+        "fraction_of_source_sentences": 0.1520912547528517
+      },
+      {
+        "classical_term": "妹",
+        "modern_category": "brothers",
+        "aligned_sentence_count": 75,
+        "source_term_sentence_count": 789,
+        "fraction_of_source_sentences": 0.09505703422053231
+      },
+      {
+        "classical_term": "妹",
+        "modern_category": "elder_brother",
+        "aligned_sentence_count": 24,
+        "source_term_sentence_count": 789,
+        "fraction_of_source_sentences": 0.030418250950570342
+      },
+      {
+        "classical_term": "妹",
+        "modern_category": "younger_brother",
+        "aligned_sentence_count": 19,
+        "source_term_sentence_count": 789,
+        "fraction_of_source_sentences": 0.024081115335868188
+      },
+      {
+        "classical_term": "妹",
+        "modern_category": "retained_nv_xiong",
+        "aligned_sentence_count": 0,
+        "source_term_sentence_count": 789,
+        "fraction_of_source_sentences": 0.0
+      },
+      {
+        "classical_term": "妹",
+        "modern_category": "retained_nv_di",
+        "aligned_sentence_count": 0,
+        "source_term_sentence_count": 789,
+        "fraction_of_source_sentences": 0.0
+      },
+      {
+        "classical_term": "妹",
+        "modern_category": "no_listed_rendering",
+        "aligned_sentence_count": 48,
+        "source_term_sentence_count": 789,
+        "fraction_of_source_sentences": 0.060836501901140684
+      },
+      {
+        "classical_term": "兄弟",
+        "modern_category": "elder_sister",
+        "aligned_sentence_count": 12,
+        "source_term_sentence_count": 2387,
+        "fraction_of_source_sentences": 0.005027230833682447
+      },
+      {
+        "classical_term": "兄弟",
+        "modern_category": "younger_sister",
+        "aligned_sentence_count": 53,
+        "source_term_sentence_count": 2387,
+        "fraction_of_source_sentences": 0.022203602848764138
+      },
+      {
+        "classical_term": "兄弟",
+        "modern_category": "sisters",
+        "aligned_sentence_count": 40,
+        "source_term_sentence_count": 2387,
+        "fraction_of_source_sentences": 0.016757436112274822
+      },
+      {
+        "classical_term": "兄弟",
+        "modern_category": "brothers",
+        "aligned_sentence_count": 2241,
+        "source_term_sentence_count": 2387,
+        "fraction_of_source_sentences": 0.9388353581901969
+      },
+      {
+        "classical_term": "兄弟",
+        "modern_category": "elder_brother",
+        "aligned_sentence_count": 60,
+        "source_term_sentence_count": 2387,
+        "fraction_of_source_sentences": 0.025136154168412233
+      },
+      {
+        "classical_term": "兄弟",
+        "modern_category": "younger_brother",
+        "aligned_sentence_count": 80,
+        "source_term_sentence_count": 2387,
+        "fraction_of_source_sentences": 0.033514872224549644
+      },
+      {
+        "classical_term": "兄弟",
+        "modern_category": "retained_nv_xiong",
+        "aligned_sentence_count": 1,
+        "source_term_sentence_count": 2387,
+        "fraction_of_source_sentences": 0.00041893590280687055
+      },
+      {
+        "classical_term": "兄弟",
+        "modern_category": "retained_nv_di",
+        "aligned_sentence_count": 0,
+        "source_term_sentence_count": 2387,
+        "fraction_of_source_sentences": 0.0
+      },
+      {
+        "classical_term": "兄弟",
+        "modern_category": "no_listed_rendering",
+        "aligned_sentence_count": 138,
+        "source_term_sentence_count": 2387,
+        "fraction_of_source_sentences": 0.057813154587348134
+      }
+    ],
+    "method": "sentence-level category cooccurrence; nonexclusive categories; no causal or word-alignment claims"
+  },
+  "primary_passages": {
+    "count": 70,
+    "works": [
+      "三国志",
+      "世说新语",
+      "仪礼",
+      "儒林外史",
+      "列女传",
+      "前汉书",
+      "史记",
+      "后汉书",
+      "太平广记",
+      "孟子",
+      "宋书",
+      "宋史",
+      "尔雅",
+      "新唐书",
+      "日知录",
+      "旧唐书",
+      "明史",
+      "春秋公羊传",
+      "春秋左传",
+      "春秋谷梁传",
+      "晋书",
+      "朱子语类",
+      "清史稿",
+      "礼记",
+      "红楼梦",
+      "能改斋漫录",
+      "说文解字",
+      "释名"
+    ],
+    "all_offsets_verified": true
+  },
+  "figures": [
+    {
+      "file": "figures/fig1_diachronic_frequency.png",
+      "pixels": [
+        3334,
+        2669
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "sha256": "0543795a4df46ead234d98a1c8f2737800d6d9c84531bd91b3a533731e4c54c9"
+    },
+    {
+      "file": "figures/fig2_genre_bifurcation.png",
+      "pixels": [
+        3333,
+        2434
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "sha256": "663dac3b3223d89661a1bcbe92aca702a0493c61ef01b23cae674b3d95e3c971"
+    },
+    {
+      "file": "figures/fig3_collocation_profiles.png",
+      "pixels": [
+        4534,
+        1774
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "sha256": "4f7fd750e6703c375337fc4afb9b3a4ada9e0cff99cdbfed61d3a2d92d1a9eff"
+    }
+  ],
+  "pipeline_verification_passed": true
+}

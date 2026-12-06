@@ -1,0 +1,57 @@
+[
+  {
+    "work_title": "前汉书",
+    "term": "女弟",
+    "raw_path": "data/raw/P1_PreQin_Han/前汉书.txt",
+    "sha256": "3fccbee46cbe1f7b0eb79a2e5151e6d4795c321a34ffcdf69c855636cdfedf29",
+    "raw_character_start": 720923,
+    "raw_character_end": 720933,
+    "passage_verbatim": "【师古曰女弟即妹也】",
+    "verbatim_verified": true,
+    "exclusion_reason": "bracketed_annotation_removed"
+  },
+  {
+    "work_title": "前汉书",
+    "term": "女弟",
+    "raw_path": "data/raw/P1_PreQin_Han/前汉书.txt",
+    "sha256": "3fccbee46cbe1f7b0eb79a2e5151e6d4795c321a34ffcdf69c855636cdfedf29",
+    "raw_character_start": 818299,
+    "raw_character_end": 818327,
+    "passage_verbatim": "【师古曰媵女之内兄弟之女则谓之侄巳之女弟则谓之娣塞絶也】",
+    "verbatim_verified": true,
+    "exclusion_reason": "bracketed_annotation_removed"
+  },
+  {
+    "work_title": "前汉书",
+    "term": "女弟",
+    "raw_path": "data/raw/P1_PreQin_Han/前汉书.txt",
+    "sha256": "3fccbee46cbe1f7b0eb79a2e5151e6d4795c321a34ffcdf69c855636cdfedf29",
+    "raw_character_start": 1081230,
+    "raw_character_end": 1081245,
+    "passage_verbatim": "【师古曰私夫女弟之私与奸通者】",
+    "verbatim_verified": true,
+    "exclusion_reason": "bracketed_annotation_removed"
+  },
+  {
+    "work_title": "前汉书",
+    "term": "女弟",
+    "raw_path": "data/raw/P1_PreQin_Han/前汉书.txt",
+    "sha256": "3fccbee46cbe1f7b0eb79a2e5151e6d4795c321a34ffcdf69c855636cdfedf29",
+    "raw_character_start": 1329913,
+    "raw_character_end": 1329929,
+    "passage_verbatim": "【师古曰小妇妾也弟谓女弟即妺也】",
+    "verbatim_verified": true,
+    "exclusion_reason": "bracketed_annotation_removed"
+  },
+  {
+    "work_title": "前汉书",
+    "term": "女弟",
+    "raw_path": "data/raw/P1_PreQin_Han/前汉书.txt",
+    "sha256": "3fccbee46cbe1f7b0eb79a2e5151e6d4795c321a34ffcdf69c855636cdfedf29",
+    "raw_character_start": 1346105,
+    "raw_character_end": 1346115,
+    "passage_verbatim": "【师古曰元帝女弟也】",
+    "verbatim_verified": true,
+    "exclusion_reason": "bracketed_annotation_removed"
+  }
+]
